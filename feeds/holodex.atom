@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-11-29T15:56:36.348Z</updated>
+  <updated>2026-11-29T16:26:36.681Z</updated>
 
   <entry>
     <id>urn:uuid:f5a103d0-5941-5b8b-b0a4-61455bc4c1dd</id>
@@ -31,6 +31,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=A9gZCW5G4ew 【LIVE on &lt;t:1795964407:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/A9gZCW5G4ew/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:3db965c4-7460-5e9c-8083-f55d4cacb0db</id>
+    <title><![CDATA[楽曲オタクのボカロ&アニソン歌枠なのじゃ!【ホロライブ/熱千めら】]]></title>
+    <link href="https://youtu.be/N6QPIKudFmM" rel="alternate" type="text/html"/>
+    <published>2026-11-29T08:34:51.000Z</published>
+    <updated>2026-11-30T10:00:00.000Z</updated>
+    <author>
+      <name>Mela Ch. 熱千めら‐ アソビ★まわり隊!</name>
+      <uri>https://www.youtube.com/channel/UC8eitCE9Z6EwUCs-VUi1blg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=N6QPIKudFmM 【LIVE on &lt;t:1796032800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/N6QPIKudFmM/maxresdefault.jpg"/>
   </entry>
 
   <entry>
