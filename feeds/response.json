@@ -142,9 +142,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-11-29T08:34:51.000Z",
-    "available_at": "2026-11-30T10:00:00.000Z",
+    "available_at": "2026-11-30T09:58:08.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UC8eitCE9Z6EwUCs-VUi1blg",
       "name": "Mela Ch. 熱千めら‐ アソビ★まわり隊!",
@@ -213,6 +213,26 @@
     }
   },
   {
+    "id": "3NyUSYm4wm8",
+    "title": "【ホロ曲歌枠】重大告知あり!ホロメン先輩のオリ曲を歌わせていただくぞ~!!【虎金妃笑虎】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-11-28T12:12:27.000Z",
+    "available_at": "2026-11-28T11:03:31.000Z",
+    "duration": 3598,
+    "status": "past",
+    "songcount": 10,
+    "channel": {
+      "id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+      "name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "org": "Hololive",
+      "suborg": "tcDEV_IS FLOW GLOW",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/YuUoz9D6C6cKCujiVYy_sWYYfLGPl52L4KKnq00SsKVzeBjAmN-NzHZFMx8niLhe_31qV5E9=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Koganei Niko"
+    }
+  },
+  {
     "id": "R20juZiqbEk",
     "title": "【オリジナル曲】好きにしてやる/虎金妃笑虎",
     "type": "stream",
@@ -230,6 +250,28 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/YuUoz9D6C6cKCujiVYy_sWYYfLGPl52L4KKnq00SsKVzeBjAmN-NzHZFMx8niLhe_31qV5E9=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Koganei Niko"
+    }
+  },
+  {
+    "id": "tgE4n3G6Va4",
+    "title": "【 #博衣こより5周年ガンダムロケ 】重大告知アリ‼️ガンダムを巡るスペシャルロケ映像公開!?~ユニコーン立像・ガンプラ・BHCPDII MUSEUM~【博衣こより・一伊那尓栖・輪堂千速/ホロライブ】",
+    "type": "stream",
+    "topic_id": "Anniversary",
+    "published_at": "2026-11-28T12:06:03.000Z",
+    "available_at": "2026-11-28T10:55:29.000Z",
+    "duration": 3999,
+    "status": "past",
+    "live_tl_count": {
+      "en": 145
+    },
+    "channel": {
+      "id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "name": "Koyori ch. 博衣こより - holoX -",
+      "org": "Hololive",
+      "suborg": "gm6th Generation -holoX-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/2PoZqbHNPXXxjPRgtAuDGY_p6use0QRNk2rN0oXPeE9NtrQGuTuD1psw6sCFDGy8fO_3JwjQPxw=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Hakui Koyori"
     }
   },
   {
@@ -355,26 +397,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/hoR2TgfGwUZ4mbNY07Ygu88wPLY0JcArmFKZDTwaPOtJmK78gdIg3dmp87NZM8SRBCpxlv02hg=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Takane Lui"
-    }
-  },
-  {
-    "id": "3NyUSYm4wm8",
-    "title": "【ホロ曲歌枠】重大告知あり!ホロメン先輩のオリ曲を歌わせていただくぞ~!!【虎金妃笑虎】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-11-27T04:35:26.000Z",
-    "available_at": "2026-11-28T11:03:31.000Z",
-    "duration": 3974,
-    "status": "past",
-    "songcount": 10,
-    "channel": {
-      "id": "UCuI_opAVX6qbxZY-a-AxFuQ",
-      "name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
-      "org": "Hololive",
-      "suborg": "tcDEV_IS FLOW GLOW",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/YuUoz9D6C6cKCujiVYy_sWYYfLGPl52L4KKnq00SsKVzeBjAmN-NzHZFMx8niLhe_31qV5E9=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Koganei Niko"
     }
   },
   {
@@ -656,28 +678,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/4eNoZ3izogRHDyK8Bsoaz8rQwOGqCn6oumnmOr9GJ5RW4aD_lD03FSAnm7XNdmDFbuqM9mje=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Isaki Riona"
-    }
-  },
-  {
-    "id": "tgE4n3G6Va4",
-    "title": "【 #博衣こより5周年ガンダムロケ 】重大告知アリ‼️ガンダムを巡るスペシャルロケ映像公開!?~ユニコーン立像・ガンプラ・BHCPDII MUSEUM~【博衣こより・一伊那尓栖・輪堂千速/ホロライブ】",
-    "type": "stream",
-    "topic_id": "Anniversary",
-    "published_at": "2026-11-23T14:43:00.000Z",
-    "available_at": "2026-11-28T10:55:29.000Z",
-    "duration": 4008,
-    "status": "past",
-    "live_tl_count": {
-      "en": 145
-    },
-    "channel": {
-      "id": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "name": "Koyori ch. 博衣こより - holoX -",
-      "org": "Hololive",
-      "suborg": "gm6th Generation -holoX-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/2PoZqbHNPXXxjPRgtAuDGY_p6use0QRNk2rN0oXPeE9NtrQGuTuD1psw6sCFDGy8fO_3JwjQPxw=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Hakui Koyori"
     }
   },
   {
