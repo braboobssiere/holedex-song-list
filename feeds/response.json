@@ -43,9 +43,9 @@
     "type": "stream",
     "topic_id": "asmr",
     "published_at": "2026-11-30T15:16:02.000Z",
-    "available_at": "2026-12-01T13:00:00.000Z",
+    "available_at": "2026-12-01T13:10:17.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCROQtXcp2loQEmvpe5rhJzQ",
       "name": "Sopia Ch. 宙科そぴあ ‐ アソビ★まわり隊!",
@@ -645,7 +645,7 @@
     "id": "dXiIcu8V9GQ",
     "title": "【3D】holoXみんなで初めてのカラオケ配信!#SSholoX 【ラプラス・ダークネス/ホロライブ】",
     "type": "stream",
-    "topic_id": "3D_Stream",
+    "topic_id": "singing",
     "published_at": "2026-11-26T11:11:15.000Z",
     "available_at": "2026-12-01T11:01:33.000Z",
     "duration": 4397,
@@ -3261,26 +3261,6 @@
     }
   },
   {
-    "id": "EG9DEE9eKvw",
-    "title": "【 歌枠 】ゲリラで歌います!!聴いてええええ❤【ホロライブ DEV_IS 響咲リオナ】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-10-29T09:13:13.000Z",
-    "available_at": "2026-10-29T08:03:49.000Z",
-    "duration": 3842,
-    "status": "past",
-    "songcount": 9,
-    "channel": {
-      "id": "UC9LSiN9hXI55svYEBrrK-tw",
-      "name": "Riona Ch. 響咲リオナ - FLOW GLOW",
-      "org": "Hololive",
-      "suborg": "tcDEV_IS FLOW GLOW",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/4eNoZ3izogRHDyK8Bsoaz8rQwOGqCn6oumnmOr9GJ5RW4aD_lD03FSAnm7XNdmDFbuqM9mje=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Isaki Riona"
-    }
-  },
-  {
     "id": "qmFipXCEuvg",
     "title": "【8周年記念】対戦よろしくお願いします!!!!【あおぎり高校/音霊魂子】",
     "type": "stream",
@@ -5428,6 +5408,25 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/lQ-mJIz6vDcKOKn2kPvLJ10W1u8Xpa9rQUxvBfDdsp-P5FioazzD7fcfYvWFwWwH5oOEq0Hl=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Shishigami Leona"
+    }
+  },
+  {
+    "id": "N5EHBv7ndeM",
+    "title": "【3D】究極心理戦!?第2回ホロライブ電気椅子ゲーム【#ホロライブ電気椅子ゲーム】",
+    "type": "stream",
+    "topic_id": "3D_Stream",
+    "published_at": "2026-08-16T11:00:06.000Z",
+    "available_at": "2026-08-16T11:00:06.000Z",
+    "duration": 6806,
+    "status": "past",
+    "channel": {
+      "id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "name": "フブキCh。白上フブキ",
+      "org": "Hololive",
+      "suborg": "c 1st Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/ytc/AIdro_mGXEeXXCCPh-sl2jKYbYpLBuCsjEGDgJaL5RQziYhyugQ=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Shirakami Fubuki"
     }
   },
   {
