@@ -101,8 +101,8 @@
     "topic_id": "Anniversary",
     "published_at": "2026-12-02T11:41:18.000Z",
     "available_at": "2026-12-03T16:00:03.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 8583,
+    "status": "past",
     "channel": {
       "id": "UCYz_5n-uDuChHtLo7My1HnQ",
       "name": "Kureiji Ollie Ch. hololive",
@@ -983,6 +983,25 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/6Y5lj4DhikLBo0UqIZ1dT3-D3aYXVPbxUgNTyYiyE_Se8AVxkGAn05D3oc1y3whpzDu-CzEQ=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "La+ Darknesss"
+    }
+  },
+  {
+    "id": "M9yhoQhblEQ",
+    "title": "【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】",
+    "type": "stream",
+    "topic_id": "Anniversary",
+    "published_at": "2026-11-25T15:08:39.000Z",
+    "available_at": "2026-12-04T12:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "name": "Kureiji Ollie Ch. hololive",
+      "org": "Hololive",
+      "suborg": "kcIndonesia 2nd Gen (holoro)",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/fCQ1LUhWHfIGkCLeZl2BG_uQhQ6IqxJ3AJJxFbG6uEpLJ1hlJ2JOoBG7FJiAREeDeEVtwJoZKA=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Kureiji Ollie"
     }
   },
   {
@@ -5217,29 +5236,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "ACHRORA"
-    }
-  },
-  {
-    "id": "Pd70RRzTioc",
-    "title": "≪3D Bae-gemite Extravaganza!! ≫ It is TIME ... w/ HUGE ANNOUNCEMENTS! #BaeBig5th",
-    "type": "stream",
-    "topic_id": "Anniversary",
-    "published_at": "2026-08-23T04:14:04.000Z",
-    "available_at": "2026-08-23T02:57:07.000Z",
-    "duration": 4329,
-    "status": "past",
-    "songcount": 1,
-    "live_tl_count": {
-      "en": 6
-    },
-    "channel": {
-      "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-      "name": "Hakos Baelz Ch. hololive",
-      "org": "Hololive",
-      "suborg": "ibEnglish -Promise-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/sFBVGkudEnu_MCH23nJdS2oTnOzd9M7e6Mgki5JBhbj4PnjWGgG2hNmW2Vozw5rr8-K0s-DpaPs=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Hakos Baelz"
     }
   },
   {
