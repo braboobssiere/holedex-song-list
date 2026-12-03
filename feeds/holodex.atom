@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-03T10:26:32.975Z</updated>
+  <updated>2026-12-03T10:56:45.458Z</updated>
 
   <entry>
     <id>urn:uuid:1fa96f67-8d52-5574-ba6a-9681f1ded2bc</id>
@@ -143,6 +143,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=XdoYXQCwirs 【LIVE on &lt;t:1796137202:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/XdoYXQCwirs/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:308ca88b-0021-5b0b-be12-daf52504c124</id>
+    <title><![CDATA[【3D】holoXみんなで初めてのカラオケ配信!#SSholoX 【ラプラス・ダークネス/ホロライブ】]]></title>
+    <link href="https://youtu.be/dXiIcu8V9GQ" rel="alternate" type="text/html"/>
+    <published>2026-12-01T12:19:07.000Z</published>
+    <updated>2026-12-01T11:01:33.000Z</updated>
+    <author>
+      <name>Laplus ch. ラプラス・ダークネス - holoX -</name>
+      <uri>https://www.youtube.com/channel/UCENwRMx5Yh42zWpzURebzTw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=dXiIcu8V9GQ 【LIVE on &lt;t:1796122893:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/dXiIcu8V9GQ/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -423,20 +437,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=Gw-O3y8lbZA 【LIVE on &lt;t:1795705233:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Gw-O3y8lbZA/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:308ca88b-0021-5b0b-be12-daf52504c124</id>
-    <title><![CDATA[【3D】holoXみんなで初めてのカラオケ配信!#SSholoX 【ラプラス・ダークネス/ホロライブ】]]></title>
-    <link href="https://youtu.be/dXiIcu8V9GQ" rel="alternate" type="text/html"/>
-    <published>2026-11-26T11:11:15.000Z</published>
-    <updated>2026-12-01T11:01:33.000Z</updated>
-    <author>
-      <name>Laplus ch. ラプラス・ダークネス - holoX -</name>
-      <uri>https://www.youtube.com/channel/UCENwRMx5Yh42zWpzURebzTw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=dXiIcu8V9GQ 【LIVE on &lt;t:1796122893:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/dXiIcu8V9GQ/maxresdefault.jpg"/>
   </entry>
 
   <entry>
