@@ -46,7 +46,7 @@
     "available_at": "2026-12-04T12:14:53.000Z",
     "duration": 0,
     "status": "live",
-    "songcount": 26,
+    "songcount": 28,
     "channel": {
       "id": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
@@ -170,6 +170,26 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/fCQ1LUhWHfIGkCLeZl2BG_uQhQ6IqxJ3AJJxFbG6uEpLJ1hlJ2JOoBG7FJiAREeDeEVtwJoZKA=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Kureiji Ollie"
+    }
+  },
+  {
+    "id": "7izKGYCLqII",
+    "title": "抗う君への鎮魂歌 / 鷹嶺ルイ(official)",
+    "type": "stream",
+    "topic_id": "Original_Song",
+    "published_at": "2026-12-01T16:38:37.000Z",
+    "available_at": "2026-12-05T09:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "songcount": 1,
+    "channel": {
+      "id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "name": "Lui ch. 鷹嶺ルイ - holoX -",
+      "org": "Hololive",
+      "suborg": "gm6th Generation -holoX-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/hoR2TgfGwUZ4mbNY07Ygu88wPLY0JcArmFKZDTwaPOtJmK78gdIg3dmp87NZM8SRBCpxlv02hg=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Takane Lui"
     }
   },
   {
@@ -1051,8 +1071,9 @@
     "topic_id": "Anniversary",
     "published_at": "2026-11-25T15:08:39.000Z",
     "available_at": "2026-12-04T11:58:56.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 10913,
+    "status": "past",
+    "songcount": 12,
     "channel": {
       "id": "UCYz_5n-uDuChHtLo7My1HnQ",
       "name": "Kureiji Ollie Ch. hololive",
@@ -2033,27 +2054,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/2jGAglj5aTcUWO7WRNfq54KV3ipKblUzxI6fAKSjAfMw6J9Qqb6NbzbJA2i0t4cKgUR7SPdWC_w=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Kaela Kovalskia"
-    }
-  },
-  {
-    "id": "CuPh6p99Ic0",
-    "title": "Shallow Shadow (Instrumental)",
-    "type": "stream",
-    "topic_id": "Original_Song",
-    "published_at": "2026-11-16T15:00:32.000Z",
-    "available_at": "2026-11-16T15:00:32.000Z",
-    "duration": 161,
-    "status": "past",
-    "songcount": 1,
-    "original_channel_id": "UCL6zH0jSt3-2MqzAZ1ciUAw",
-    "channel": {
-      "id": "UC1uv2Oq6kNxgATlCiez59hw",
-      "name": "Towa Ch. 常闇トワ",
-      "org": "Hololive",
-      "suborg": "fa4th Generation (holoForce)",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/kF39-I4IfZJOWuGiciawwB-v4M_X9u6_-jxCvAiYSHSRuUS-LdpeWWRHO7c4Pk8sXROBaPl9iMQ=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Tokoyami Towa"
     }
   },
   {
