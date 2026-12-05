@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-05T05:26:34.033Z</updated>
+  <updated>2026-12-05T05:56:37.103Z</updated>
+
+  <entry>
+    <id>urn:uuid:0a54aeb8-8abf-5d5f-9dec-a41720c8a445</id>
+    <title><![CDATA[抗う君への鎮魂歌 / 鷹嶺ルイ(official)]]></title>
+    <link href="https://youtu.be/uEn9JJJiC4c" rel="alternate" type="text/html"/>
+    <published>2026-12-05T05:12:05.000Z</published>
+    <updated>2026-12-05T09:00:00.000Z</updated>
+    <author>
+      <name>Lui ch. 鷹嶺ルイ - holoX -</name>
+      <uri>https://www.youtube.com/channel/UCs9_O1tRPMQTHQ-N_L6FU2g</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=uEn9JJJiC4c 【LIVE on &lt;t:1796461200:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/uEn9JJJiC4c/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:e5e249eb-0428-5fd8-9074-7e60da4bbd93</id>
