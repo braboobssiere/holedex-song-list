@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-05T13:26:32.416Z</updated>
+  <updated>2026-12-05T13:56:36.553Z</updated>
+
+  <entry>
+    <id>urn:uuid:65b7c42f-dfff-5e4d-a2b4-e6e6867dac5c</id>
+    <title><![CDATA[??????]]></title>
+    <link href="https://youtu.be/9DeHEdGWfAM" rel="alternate" type="text/html"/>
+    <published>2026-12-05T13:30:08.000Z</published>
+    <updated>2026-12-05T13:30:08.000Z</updated>
+    <author>
+      <name>Anya Melfissa Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UC727SQYUvx5pDDGQpTICNWg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=9DeHEdGWfAM 【LIVE on &lt;t:1796477408:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/9DeHEdGWfAM/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:44b16943-ec13-553a-b517-4bf747e780ab</id>
@@ -79,7 +93,7 @@
     <id>urn:uuid:142ee0e0-4f68-5c0e-9bc8-badfd33d3c04</id>
     <title><![CDATA[【#生スバル】歌枠やるしゅばあああああああああああああああああああああああああああああああああああ【ホロライブ/大空スバル】]]></title>
     <link href="https://youtu.be/78wnR8uh5Ts" rel="alternate" type="text/html"/>
-    <published>2026-12-03T08:23:10.000Z</published>
+    <published>2026-12-03T14:46:01.000Z</published>
     <updated>2026-12-03T13:06:58.000Z</updated>
     <author>
       <name>Subaru Ch. 大空スバル</name>
