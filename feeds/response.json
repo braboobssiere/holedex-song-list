@@ -1,24 +1,5 @@
 [
   {
-    "id": "LVhPBzIadlc",
-    "title": "【T4 KARAOKE SET UP】PICKING LOVE SONGS",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-05T16:36:49.000Z",
-    "available_at": "2026-12-06T04:00:00.000Z",
-    "duration": 0,
-    "status": "upcoming",
-    "channel": {
-      "id": "UCTVSOgYuSWmNAt-lnJPkEEw",
-      "name": "Jurard T Rexford Ch. HOLOSTARS-EN",
-      "org": "Hololive",
-      "suborg": "oeHOLOSTARS English -ARMIS-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/SlCos_lnLDMWGDChJ7do9xTh4LsfXM6oKPGJqOmueHk8JMaHxxc2Y6-axY9ddMik95ATJgp5EQ=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Jurard T Rexford"
-    }
-  },
-  {
     "id": "O-J2uPtwIEc",
     "title": "exordium. (Instrumental)",
     "type": "stream",
@@ -61,14 +42,33 @@
     }
   },
   {
+    "id": "VNAI94rxz-U",
+    "title": "Tumpeng Rice for Anniversary 🇮🇩!! ID Food Talk (w/ Pics) #Reinevers6ry【Pavolia Reine/hololive】",
+    "type": "stream",
+    "topic_id": "Anniversary",
+    "published_at": "2026-12-05T14:36:51.000Z",
+    "available_at": "2026-12-06T05:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "name": "Pavolia Reine Ch. hololive",
+      "org": "Hololive",
+      "suborg": "kcIndonesia 2nd Gen (holoro)",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/gV1Zr_UQCBsmfyqaJhgj46qud_7HkvdqDNobqz-GSY7cQ4GNSltNxAyc1Y1-9HXXvSoORbzc=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Pavolia Reine"
+    }
+  },
+  {
     "id": "ocaQUi85bRA",
     "title": "6th Anniversary Countdown Time! 6周年カウントダウン #Reinevers6ry【Pavolia Reine/hololive】",
     "type": "stream",
     "topic_id": "Anniversary",
     "published_at": "2026-12-05T14:27:50.000Z",
     "available_at": "2026-12-05T16:31:28.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 3863,
+    "status": "past",
     "channel": {
       "id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
       "name": "Pavolia Reine Ch. hololive",
@@ -88,7 +88,7 @@
     "available_at": "2026-12-05T13:30:08.000Z",
     "duration": 211,
     "status": "past",
-    "songcount": 2,
+    "songcount": 1,
     "channel": {
       "id": "UC727SQYUvx5pDDGQpTICNWg",
       "name": "Anya Melfissa Ch. hololive",
@@ -3258,6 +3258,25 @@
     }
   },
   {
+    "id": "4GbzRgCPLAg",
+    "title": "【UNARCHIVED KAAROAKE】OKTOBERJEST KAROAKEEE",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-10-31T23:30:56.000Z",
+    "available_at": "2026-10-31T23:32:07.000Z",
+    "duration": 0,
+    "status": "missing",
+    "channel": {
+      "id": "UCvN5h1ShZtc7nly3pezRayg",
+      "name": "Cecilia Immergreen Ch. hololive",
+      "org": "Hololive",
+      "suborg": "jaEnglish -Justice-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/sSuJylnDA4Si69bKWVzwUhrOhgIkBCzGE6DHgDyHCJux8TKi7WU8GyKaKZHEN0a3QG7s2yJ399g=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Cecilia Immergreen"
+    }
+  },
+  {
     "id": "4-vdWBdgVYY",
     "title": "【#花幽カノン3D】ついに初披露!歌う幽霊、最高のハロウィンライブをお届けします【花幽カノン 3Dお披露目ハロウィンライブ】",
     "type": "stream",
@@ -4902,28 +4921,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/gv-5tmPSiFipkP01atgnCS6WwdxzUxfermmqGw_UhuDNtRFmbdb2NALcL6rR0LxaM5JX9JhE9g=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Yuzuki Choco"
-    }
-  },
-  {
-    "id": "Wj2CiJL8M4o",
-    "title": "【8周年】8周年記念!新旧マネちゃんプロフ&引継ぎ書 告知アリ!【百鬼あやめ/ホロライブ】",
-    "type": "stream",
-    "topic_id": "Anniversary",
-    "published_at": "2026-09-03T16:03:01.000Z",
-    "available_at": "2026-09-03T11:09:07.000Z",
-    "duration": 16280,
-    "status": "past",
-    "live_tl_count": {
-      "en": 273
-    },
-    "channel": {
-      "id": "UC7fk0CB07ly8oSl0aqKkqFg",
-      "name": "Nakiri Ayame Ch. 百鬼あやめ",
-      "org": "Hololive",
-      "suborg": "d 2nd Generation",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/3CeLWGYb6cLUywTJzNt-UpITviNxeGNvtjhIqbV-AIybCqCoFw9onWtg91bjwpqvfEP9mfqIR4Q=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Nakiri Ayame"
     }
   },
   {
