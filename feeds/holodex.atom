@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-07T08:56:39.952Z</updated>
+  <updated>2026-12-07T09:26:41.885Z</updated>
+
+  <entry>
+    <id>urn:uuid:16711515-0791-50fc-a60b-f9f0e1085335</id>
+    <title><![CDATA[???  /  大神ミオ. official MV]]></title>
+    <link href="https://youtu.be/tCV4RsWxYMU" rel="alternate" type="text/html"/>
+    <published>2026-12-07T08:59:47.000Z</published>
+    <updated>2026-12-07T12:05:00.000Z</updated>
+    <author>
+      <name>Mio Channel 大神ミオ</name>
+      <uri>https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=tCV4RsWxYMU 【LIVE on &lt;t:1796645100:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/tCV4RsWxYMU/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:316367af-5fbe-5a9f-a34d-004d128837a4</id>
@@ -93,7 +107,7 @@
     <id>urn:uuid:accb9054-8761-5704-a598-43fd6001e33f</id>
     <title><![CDATA[【 歌枠】NO39 12月はどうですか?今日はいつもより長めに同時視聴もしながらうたってこ~~! 【ホロライブ/ ロボ子さん #ろぼめろでぃ】]]></title>
     <link href="https://youtu.be/tHgRlHFD5eo" rel="alternate" type="text/html"/>
-    <published>2026-12-05T09:03:31.000Z</published>
+    <published>2026-12-05T10:44:27.000Z</published>
     <updated>2026-12-05T09:07:03.000Z</updated>
     <author>
       <name>Roboco Ch. - ロボ子</name>
