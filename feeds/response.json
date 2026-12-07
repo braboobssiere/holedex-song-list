@@ -24,9 +24,9 @@
     "type": "stream",
     "topic_id": "Anniversary",
     "published_at": "2026-12-07T08:30:45.000Z",
-    "available_at": "2026-12-07T11:00:00.000Z",
+    "available_at": "2026-12-07T11:01:23.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "name": "astel ch.アステル",
@@ -498,9 +498,12 @@
     "type": "stream",
     "topic_id": "Anniversary",
     "published_at": "2026-12-03T12:14:01.000Z",
-    "available_at": "2026-12-07T11:00:00.000Z",
+    "available_at": "2026-12-07T10:57:47.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
+    "live_tl_count": {
+      "en": 29
+    },
     "channel": {
       "id": "UCp-5t9SrOQwXMU7iIjQfARg",
       "name": "Mio Channel 大神ミオ",
@@ -1033,6 +1036,25 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/V1Ow-KEzUUTOpE6dp3oQzxRAH1t-zwkfnlG8lGG6TbJ5SLPyfNXCSH3xAGVmaDEZfNA4xe4kJQ=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Nerissa Ravencroft"
+    }
+  },
+  {
+    "id": "q1YB-RVa1vU",
+    "title": "【#MariringBdayLive】Stage of The Marionette【Maria Marionette | NIJISANJI EN】",
+    "type": "stream",
+    "topic_id": "Birthday",
+    "published_at": "2026-11-29T17:04:26.000Z",
+    "available_at": "2026-12-07T10:59:07.000Z",
+    "duration": 0,
+    "status": "live",
+    "channel": {
+      "id": "UCwaS8_S7kMiKA3izlTWHbQg",
+      "name": "Maria Marionette 【NIJISANJI EN】",
+      "org": "Nijisanji",
+      "suborg": "5aEN ILUNA",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/Q2fKA6MbNRvVzMKcM4BoJvoOBH73hIbt1FrK8BBHsrzraMel514sP_9IcW3MBOsfZOO6qNd_EA=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Maria Marionette"
     }
   },
   {
@@ -5571,25 +5593,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "ACHRORA"
-    }
-  },
-  {
-    "id": "7G2ClpZj-CQ",
-    "title": "【3D新衣装】9回目の誕生日は好き放題に「絢・爛・豪・華!!!」【#朝ノ瑠璃生誕3D2026】",
-    "type": "stream",
-    "topic_id": "Birthday",
-    "published_at": "2026-08-04T13:02:39.000Z",
-    "available_at": "2026-08-04T09:19:54.000Z",
-    "duration": 12201,
-    "status": "past",
-    "channel": {
-      "id": "UCODNLyn3L83wEmC0DLL0cxA",
-      "name": "朝ノ姉妹ぷろじぇくと",
-      "org": "Independents",
-      "suborg": "ZZ",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/WbnsH6bcPV6sANFjYNSNOsvoUe_9vyyW4d8M6bq1oGTpphynDwEaHv2IcOmXb2IhDhLp37X6TA=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Asano Ninja Sisters"
     }
   },
   {
