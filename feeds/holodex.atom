@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-08T05:56:36.179Z</updated>
+  <updated>2026-12-08T06:26:33.457Z</updated>
 
   <entry>
     <id>urn:uuid:a81ffef9-6cd2-5377-9d59-df7eb58f2cc0</id>
@@ -45,6 +45,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=tCV4RsWxYMU 【LIVE on &lt;t:1796645110:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/tCV4RsWxYMU/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:c79593f5-adc6-5dc2-b38f-bd3eff5f1e39</id>
+    <title><![CDATA[【歌枠】J-popいっぱい歌っちゃおう!!【 #UNIT_B / #宵凪ネオン】]]></title>
+    <link href="https://youtu.be/sDIfQnfG5pI" rel="alternate" type="text/html"/>
+    <published>2026-12-07T11:01:15.000Z</published>
+    <updated>2026-12-08T10:00:00.000Z</updated>
+    <author>
+      <name>UNIT B (Pre-Debut) - mekPark</name>
+      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=sDIfQnfG5pI 【LIVE on &lt;t:1796724000:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/sDIfQnfG5pI/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1403,20 +1417,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=X2vuO3s1vBE 【LIVE on &lt;t:1793615606:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/X2vuO3s1vBE/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:bfc927ad-4b0e-561f-8466-95a68944a2fd</id>
-    <title><![CDATA[【 歌枠】NO36 復活のろぼめろでぃ✨ 告知があるので今週は今やるしかないないっ✨ 【ホロライブ/ ロボ子さん #ろぼめろでぃ】]]></title>
-    <link href="https://youtu.be/TEPBDaYLqOE" rel="alternate" type="text/html"/>
-    <published>2026-11-02T11:06:16.000Z</published>
-    <updated>2026-11-02T08:59:18.000Z</updated>
-    <author>
-      <name>Roboco Ch. - ロボ子</name>
-      <uri>https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=TEPBDaYLqOE 【LIVE on &lt;t:1793609958:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/TEPBDaYLqOE/maxresdefault.jpg"/>
   </entry>
 
   <entry>
