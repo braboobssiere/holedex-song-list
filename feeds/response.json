@@ -5,9 +5,9 @@
     "type": "stream",
     "topic_id": "Anniversary",
     "published_at": "2026-12-08T11:53:29.000Z",
-    "available_at": "2026-12-08T14:00:00.000Z",
+    "available_at": "2026-12-08T14:02:28.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCp-5t9SrOQwXMU7iIjQfARg",
       "name": "Mio Channel 大神ミオ",
@@ -83,9 +83,12 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-07T16:20:32.000Z",
-    "available_at": "2026-12-08T14:00:00.000Z",
+    "available_at": "2026-12-08T14:02:22.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
+    "live_tl_count": {
+      "en": 9
+    },
     "channel": {
       "id": "UCROQtXcp2loQEmvpe5rhJzQ",
       "name": "Sopia Ch. 宙科そぴあ ‐ アソビ★まわり隊!",
