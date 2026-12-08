@@ -1,5 +1,26 @@
 [
   {
+    "id": "Mtt6oCTGIuE",
+    "title": "Because I Am...",
+    "type": "stream",
+    "topic_id": "Original_Song",
+    "published_at": "2026-12-08T10:03:37.000Z",
+    "available_at": "2026-12-08T10:03:37.000Z",
+    "duration": 238,
+    "status": "past",
+    "songcount": 1,
+    "original_channel_id": "UCrzT1p8gn0hQTBeMA6e2YiA",
+    "channel": {
+      "id": "UC5CwaMl1eIgY8h02uZw7u8A",
+      "name": "Suisei Channel",
+      "org": "Hololive",
+      "suborg": "0x0th Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/ytc/AIdro_kLDBK5ksSvk5-XJ6S8e0kWfjy7mVl3jyUkgDeMQ7rlCpU=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Hoshimachi Suisei"
+    }
+  },
+  {
     "id": "NFDXQhkLXhM",
     "title": "【歌枠】たのしく歌っちゃおー!【轟はじめ/ホロライブReGLOSS】",
     "type": "stream",
@@ -124,9 +145,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-07T11:01:15.000Z",
-    "available_at": "2026-12-08T10:00:00.000Z",
+    "available_at": "2026-12-08T09:59:20.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "name": "UNIT B (Pre-Debut) - mekPark",
@@ -2299,25 +2320,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/YuUoz9D6C6cKCujiVYy_sWYYfLGPl52L4KKnq00SsKVzeBjAmN-NzHZFMx8niLhe_31qV5E9=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Koganei Niko"
-    }
-  },
-  {
-    "id": "5hEsLbUM9hc",
-    "title": "【ホロドリ】『Burning hope』IRyS (Full ver.)",
-    "type": "stream",
-    "topic_id": "Original_Song",
-    "published_at": "2026-11-18T12:00:14.000Z",
-    "available_at": "2026-11-18T12:00:14.000Z",
-    "duration": 200,
-    "status": "past",
-    "channel": {
-      "id": "UCawGfU44CZxd2ZVf_VGijbA",
-      "name": "hololive Dreams ホロライブドリームス",
-      "org": "Hololive",
-      "suborg": "w_Misc",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/xYBZ3SRfI0dFYmNmUCSvZJ19Jsr6ax6TZQA6Q4ynehOOmNS5TwlFaYXLHeaEEs7w11PtC6VmFu8=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "hololive Dreams"
     }
   },
   {
