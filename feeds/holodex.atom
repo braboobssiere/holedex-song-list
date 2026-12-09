@@ -3,7 +3,63 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-09T14:56:34.639Z</updated>
+  <updated>2026-12-09T15:26:32.830Z</updated>
+
+  <entry>
+    <id>urn:uuid:6692be03-1e90-513f-9b24-4915897e4c59</id>
+    <title><![CDATA[RE:iGN]]></title>
+    <link href="https://youtu.be/z9mvEimUiKg" rel="alternate" type="text/html"/>
+    <published>2026-12-09T15:00:30.000Z</published>
+    <updated>2026-12-09T15:00:30.000Z</updated>
+    <author>
+      <name>AZKi Channel</name>
+      <uri>https://www.youtube.com/channel/UC0TXe_LYZ4scaW2XMyi5_kw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=z9mvEimUiKg 【LIVE on &lt;t:1796828430:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/z9mvEimUiKg/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:01ac76d9-445d-5945-aa74-3a50e2c4321a</id>
+    <title><![CDATA[Full Bloom]]></title>
+    <link href="https://youtu.be/YSwo81slX7k" rel="alternate" type="text/html"/>
+    <published>2026-12-09T15:00:29.000Z</published>
+    <updated>2026-12-09T15:00:29.000Z</updated>
+    <author>
+      <name>Hakos Baelz Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UCgmPnx-EEeOrZSg5Tiw7ZRQ</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=YSwo81slX7k 【LIVE on &lt;t:1796828429:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/YSwo81slX7k/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:04d35e7d-ab1c-51fe-9e01-c077eba8904e</id>
+    <title><![CDATA[キツネノウタゲ]]></title>
+    <link href="https://youtu.be/CSOXlJ_7vsM" rel="alternate" type="text/html"/>
+    <published>2026-12-09T15:00:19.000Z</published>
+    <updated>2026-12-09T15:00:19.000Z</updated>
+    <author>
+      <name>フブキCh。白上フブキ</name>
+      <uri>https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=CSOXlJ_7vsM 【LIVE on &lt;t:1796828419:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/CSOXlJ_7vsM/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:590d6591-294f-5e9f-aaf4-cfc38e2664a6</id>
+    <title><![CDATA[PeCHA KuCHA]]></title>
+    <link href="https://youtu.be/Q9R38sIDgqo" rel="alternate" type="text/html"/>
+    <published>2026-12-09T15:00:10.000Z</published>
+    <updated>2026-12-09T15:00:10.000Z</updated>
+    <author>
+      <name>Kobo Kanaeru Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UCjLEmnpCNeisMxy134KPwWw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=Q9R38sIDgqo 【LIVE on &lt;t:1796828410:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Q9R38sIDgqo/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:1ab6574b-fd7e-5802-b5df-b7e92e5c49c5</id>
@@ -31,6 +87,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=igVya3UHPuY 【LIVE on &lt;t:1796824826:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/igVya3UHPuY/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:6b833c2b-58ff-57be-9de9-d6b312a89481</id>
+    <title><![CDATA[Particle / 獅白ぼたん【original】]]></title>
+    <link href="https://youtu.be/sKj8QpaOuEw" rel="alternate" type="text/html"/>
+    <published>2026-12-09T05:34:58.000Z</published>
+    <updated>2026-12-10T09:00:00.000Z</updated>
+    <author>
+      <name>Botan Ch.獅白ぼたん</name>
+      <uri>https://www.youtube.com/channel/UCUKD-uaobj9jiqB-VXt71mA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=sKj8QpaOuEw 【LIVE on &lt;t:1796893200:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/sKj8QpaOuEw/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -860,34 +930,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:1df445c9-9eb8-5b8e-a892-6d27eea6e403</id>
-    <title><![CDATA[【Original】Reverberate / 響咲リオナ【Official MV】]]></title>
-    <link href="https://youtu.be/YnvABKEizsE" rel="alternate" type="text/html"/>
-    <published>2026-11-23T09:30:06.000Z</published>
-    <updated>2026-11-23T09:30:06.000Z</updated>
-    <author>
-      <name>Riona Ch. 響咲リオナ - FLOW GLOW</name>
-      <uri>https://www.youtube.com/channel/UC9LSiN9hXI55svYEBrrK-tw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=YnvABKEizsE 【LIVE on &lt;t:1795426206:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/YnvABKEizsE/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:c4aed0fa-59aa-5cb2-bd47-4831b8bb3cf6</id>
-    <title><![CDATA[【ホロドリ】『Halulu』Pavolia Reine (Full ver.)]]></title>
-    <link href="https://youtu.be/9l8Sz2j_aA8" rel="alternate" type="text/html"/>
-    <published>2026-11-22T12:00:28.000Z</published>
-    <updated>2026-11-22T12:00:28.000Z</updated>
-    <author>
-      <name>hololive Dreams ホロライブドリームス</name>
-      <uri>https://www.youtube.com/channel/UCawGfU44CZxd2ZVf_VGijbA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=9l8Sz2j_aA8 【LIVE on &lt;t:1795348828:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/9l8Sz2j_aA8/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:6ed593d3-753d-58a6-bfcc-fef63e088b8b</id>
     <title><![CDATA[【ゆるゆる】リクエスト曲弾き語り&エレキ音作り配信🌳【 #UNIT_B / #清澄ライラ】]]></title>
     <link href="https://youtu.be/EgIfdbwsPlM" rel="alternate" type="text/html"/>
@@ -916,48 +958,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:94ad55c5-16d9-5f81-a4b6-893bd2168867</id>
-    <title><![CDATA[【ホロドリ】『Halulu』Pavolia Reine (Official Music Video)]]></title>
-    <link href="https://youtu.be/pzUoVO4Lf6o" rel="alternate" type="text/html"/>
-    <published>2026-11-21T11:00:12.000Z</published>
-    <updated>2026-11-21T11:00:12.000Z</updated>
-    <author>
-      <name>hololive Dreams ホロライブドリームス</name>
-      <uri>https://www.youtube.com/channel/UCawGfU44CZxd2ZVf_VGijbA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=pzUoVO4Lf6o 【LIVE on &lt;t:1795258812:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/pzUoVO4Lf6o/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:6b349ff7-c158-5678-ac13-10c9105456b8</id>
-    <title><![CDATA[ビギナーズハイ / 大神ミオ【Official MV】]]></title>
-    <link href="https://youtu.be/TZmaUP8ktzM" rel="alternate" type="text/html"/>
-    <published>2026-11-21T10:00:08.000Z</published>
-    <updated>2026-11-21T10:00:08.000Z</updated>
-    <author>
-      <name>Mio Channel 大神ミオ</name>
-      <uri>https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=TZmaUP8ktzM 【LIVE on &lt;t:1795255208:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/TZmaUP8ktzM/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:528dbb59-b690-5b44-b833-0d7b0bb0ad53</id>
-    <title><![CDATA[ドリームキャッチピュアいろは! - アニメ尺ver/ 風真いろは(official)]]></title>
-    <link href="https://youtu.be/6nBnZCicBLk" rel="alternate" type="text/html"/>
-    <published>2026-11-21T09:00:08.000Z</published>
-    <updated>2026-11-21T09:00:08.000Z</updated>
-    <author>
-      <name>Iroha ch. 風真いろは - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=6nBnZCicBLk 【LIVE on &lt;t:1795251608:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/6nBnZCicBLk/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:404153ad-2317-55ed-8761-35ded3a8275e</id>
     <title><![CDATA[【歌枠 KARAOKE】縦型歌雑談〜❕【水宮枢/ホロライブDEV_IS】]]></title>
     <link href="https://youtu.be/Oo2gVVXafTk" rel="alternate" type="text/html"/>
@@ -972,34 +972,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:56bacdf0-da3f-5974-8613-7aa4206908aa</id>
-    <title><![CDATA[ビギナーズ・ハイ]]></title>
-    <link href="https://youtu.be/jWbSIu5namo" rel="alternate" type="text/html"/>
-    <published>2026-11-20T15:00:31.000Z</published>
-    <updated>2026-11-20T15:00:31.000Z</updated>
-    <author>
-      <name>Mio Channel 大神ミオ</name>
-      <uri>https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=jWbSIu5namo 【LIVE on &lt;t:1795186831:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/jWbSIu5namo/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:f9f95b46-fe72-5607-b65a-148c073628ec</id>
-    <title><![CDATA[【ホロドリ】『前略、君に捧げるらびゅそんぐ!』桃鈴ねね (Full ver.)]]></title>
-    <link href="https://youtu.be/f-Cero3U-5g" rel="alternate" type="text/html"/>
-    <published>2026-11-20T12:00:04.000Z</published>
-    <updated>2026-11-20T12:00:04.000Z</updated>
-    <author>
-      <name>hololive Dreams ホロライブドリームス</name>
-      <uri>https://www.youtube.com/channel/UCawGfU44CZxd2ZVf_VGijbA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=f-Cero3U-5g 【LIVE on &lt;t:1795176004:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/f-Cero3U-5g/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:a1bca60f-67a8-5d47-8ca2-bb9f06d409ce</id>
     <title><![CDATA[【ガチ練習】今日も元気に練習だ!!【 #UNIT_B / #玲銘ミラ】]]></title>
     <link href="https://youtu.be/mqzhPMFOu-8" rel="alternate" type="text/html"/>
@@ -1011,20 +983,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=mqzhPMFOu-8 【LIVE on &lt;t:1795150815:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/mqzhPMFOu-8/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:71f33890-9166-5e21-89a0-008fcf6b1a1b</id>
-    <title><![CDATA[【#ホロじゃん】アニメーションMV【神ツモ☆ドラドラ伝説】]]></title>
-    <link href="https://youtu.be/wqCcCrb75ew" rel="alternate" type="text/html"/>
-    <published>2026-11-20T10:09:50.000Z</published>
-    <updated>2026-11-20T10:09:50.000Z</updated>
-    <author>
-      <name>ホロライブ麻雀 -ホロじゃん-</name>
-      <uri>https://www.youtube.com/channel/UCIvJ2ws0x3ulxR5EZ8ZzA2A</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=wqCcCrb75ew 【LIVE on &lt;t:1795169390:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/wqCcCrb75ew/maxresdefault.jpg"/>
   </entry>
 
   <entry>
