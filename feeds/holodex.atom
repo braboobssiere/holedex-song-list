@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-09T04:56:37.097Z</updated>
+  <updated>2026-12-09T05:26:27.570Z</updated>
 
   <entry>
     <id>urn:uuid:a481614a-b9b0-59c5-b826-ba360d82f265</id>
@@ -283,6 +283,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=78wnR8uh5Ts 【LIVE on &lt;t:1796303218:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/78wnR8uh5Ts/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:c7ffc5ee-230d-53e3-a349-cc8e14d10a80</id>
+    <title><![CDATA[【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】]]></title>
+    <link href="https://youtu.be/59EByrvhE_w" rel="alternate" type="text/html"/>
+    <published>2026-12-03T12:14:01.000Z</published>
+    <updated>2026-12-07T10:57:47.000Z</updated>
+    <author>
+      <name>Mio Channel 大神ミオ</name>
+      <uri>https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=59EByrvhE_w 【LIVE on &lt;t:1796641067:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/59EByrvhE_w/maxresdefault.jpg"/>
   </entry>
 
   <entry>
