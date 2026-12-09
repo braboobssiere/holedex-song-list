@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-09T09:56:28.781Z</updated>
+  <updated>2026-12-09T10:26:27.596Z</updated>
+
+  <entry>
+    <id>urn:uuid:4305b3da-578a-5503-91c9-0955e016d6bb</id>
+    <title><![CDATA[【歌枠】深夜にしっとり歌うよ🌙告知もある…!?Singing Stream【ホロライブ / AZKi】]]></title>
+    <link href="https://youtu.be/igVya3UHPuY" rel="alternate" type="text/html"/>
+    <published>2026-12-09T10:00:23.000Z</published>
+    <updated>2026-12-09T14:00:00.000Z</updated>
+    <author>
+      <name>AZKi Channel</name>
+      <uri>https://www.youtube.com/channel/UC0TXe_LYZ4scaW2XMyi5_kw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=igVya3UHPuY 【LIVE on &lt;t:1796824800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/igVya3UHPuY/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:a481614a-b9b0-59c5-b826-ba360d82f265</id>
@@ -62,6 +76,20 @@
   </entry>
 
   <entry>
+    <id>urn:uuid:c7ffc5ee-230d-53e3-a349-cc8e14d10a80</id>
+    <title><![CDATA[【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】]]></title>
+    <link href="https://youtu.be/59EByrvhE_w" rel="alternate" type="text/html"/>
+    <published>2026-12-07T12:05:59.000Z</published>
+    <updated>2026-12-07T10:57:47.000Z</updated>
+    <author>
+      <name>Mio Channel 大神ミオ</name>
+      <uri>https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=59EByrvhE_w 【LIVE on &lt;t:1796641067:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/59EByrvhE_w/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
     <id>urn:uuid:16711515-0791-50fc-a60b-f9f0e1085335</id>
     <title><![CDATA[光の礫  /  大神ミオ. official MV]]></title>
     <link href="https://youtu.be/tCV4RsWxYMU" rel="alternate" type="text/html"/>
@@ -73,6 +101,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=tCV4RsWxYMU 【LIVE on &lt;t:1796645110:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/tCV4RsWxYMU/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:19cb365a-53ef-5510-9aff-3d8ed45854ff</id>
+    <title><![CDATA[【#MariringBdayLive】Stage of The Marionette【Maria Marionette | NIJISANJI EN】]]></title>
+    <link href="https://youtu.be/q1YB-RVa1vU" rel="alternate" type="text/html"/>
+    <published>2026-12-07T11:57:58.000Z</published>
+    <updated>2026-12-07T10:59:07.000Z</updated>
+    <author>
+      <name>Maria Marionette 【NIJISANJI EN】</name>
+      <uri>https://www.youtube.com/channel/UCwaS8_S7kMiKA3izlTWHbQg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=q1YB-RVa1vU 【LIVE on &lt;t:1796641147:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/q1YB-RVa1vU/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -283,20 +325,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=78wnR8uh5Ts 【LIVE on &lt;t:1796303218:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/78wnR8uh5Ts/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:c7ffc5ee-230d-53e3-a349-cc8e14d10a80</id>
-    <title><![CDATA[【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】]]></title>
-    <link href="https://youtu.be/59EByrvhE_w" rel="alternate" type="text/html"/>
-    <published>2026-12-03T12:14:01.000Z</published>
-    <updated>2026-12-07T10:57:47.000Z</updated>
-    <author>
-      <name>Mio Channel 大神ミオ</name>
-      <uri>https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=59EByrvhE_w 【LIVE on &lt;t:1796641067:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/59EByrvhE_w/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -563,20 +591,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=-m7Ae-BjVNU 【LIVE on &lt;t:1796000416:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/-m7Ae-BjVNU/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:19cb365a-53ef-5510-9aff-3d8ed45854ff</id>
-    <title><![CDATA[【#MariringBdayLive】Stage of The Marionette【Maria Marionette | NIJISANJI EN】]]></title>
-    <link href="https://youtu.be/q1YB-RVa1vU" rel="alternate" type="text/html"/>
-    <published>2026-11-29T17:04:26.000Z</published>
-    <updated>2026-12-07T10:59:07.000Z</updated>
-    <author>
-      <name>Maria Marionette 【NIJISANJI EN】</name>
-      <uri>https://www.youtube.com/channel/UCwaS8_S7kMiKA3izlTWHbQg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=q1YB-RVa1vU 【LIVE on &lt;t:1796641147:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/q1YB-RVa1vU/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1417,20 +1431,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=Q3yMMD9GNow 【LIVE on &lt;t:1793696518:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Q3yMMD9GNow/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:df4754be-fd19-598d-af8e-e3b1deffe0f2</id>
-    <title><![CDATA[【歌枠】リクエスト歌枠∼!【轟はじめ/ホロライブReGLOSS】]]></title>
-    <link href="https://youtu.be/N0zOqrloArU" rel="alternate" type="text/html"/>
-    <published>2026-11-02T13:21:20.000Z</published>
-    <updated>2026-11-02T11:30:43.000Z</updated>
-    <author>
-      <name>Hajime Ch. 轟はじめ ‐ ReGLOSS</name>
-      <uri>https://www.youtube.com/channel/UC1iA6_NT4mtAcIII6ygrvCw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=N0zOqrloArU 【LIVE on &lt;t:1793619043:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/N0zOqrloArU/maxresdefault.jpg"/>
   </entry>
 
   <entry>

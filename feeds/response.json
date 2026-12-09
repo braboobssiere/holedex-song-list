@@ -1,5 +1,24 @@
 [
   {
+    "id": "igVya3UHPuY",
+    "title": "【歌枠】深夜にしっとり歌うよ🌙告知もある…!?Singing Stream【ホロライブ / AZKi】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-09T10:00:23.000Z",
+    "available_at": "2026-12-09T14:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+      "name": "AZKi Channel",
+      "org": "Hololive",
+      "suborg": "0z0th Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/tRZGMhn8vSvYE0_15SjaE_3dTH5JTZzjdnb5gs1StecT1tKn1gQ2tVkRfi_n42Q5fYz13ewdayo=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "AZKi"
+    }
+  },
+  {
     "id": "I67dut9cCOw",
     "title": "【直筆サイン確定?】大神ミオ 3rdアルバム発売決定&8周年グッズ受注受付開始!【#昼ホロ/#井月みちる】",
     "type": "stream",
@@ -166,6 +185,29 @@
     }
   },
   {
+    "id": "59EByrvhE_w",
+    "title": "【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
+    "type": "stream",
+    "topic_id": "Anniversary",
+    "published_at": "2026-12-07T12:05:59.000Z",
+    "available_at": "2026-12-07T10:57:47.000Z",
+    "duration": 3640,
+    "status": "past",
+    "songcount": 10,
+    "live_tl_count": {
+      "en": 108
+    },
+    "channel": {
+      "id": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "name": "Mio Channel 大神ミオ",
+      "org": "Hololive",
+      "suborg": "d_GAMERS",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/JV8VdQFA7eZk5H1cRxHyIdLKQ5wD6EBywjxLzrne2EpY9LSiVgtapvh0iQA6plVNxdIKNxK0NRU=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Ookami Mio"
+    }
+  },
+  {
     "id": "tCV4RsWxYMU",
     "title": "光の礫  /  大神ミオ. official MV",
     "type": "stream",
@@ -183,6 +225,26 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/JV8VdQFA7eZk5H1cRxHyIdLKQ5wD6EBywjxLzrne2EpY9LSiVgtapvh0iQA6plVNxdIKNxK0NRU=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Ookami Mio"
+    }
+  },
+  {
+    "id": "q1YB-RVa1vU",
+    "title": "【#MariringBdayLive】Stage of The Marionette【Maria Marionette | NIJISANJI EN】",
+    "type": "stream",
+    "topic_id": "Birthday",
+    "published_at": "2026-12-07T11:57:58.000Z",
+    "available_at": "2026-12-07T10:59:07.000Z",
+    "duration": 3297,
+    "status": "past",
+    "songcount": 8,
+    "channel": {
+      "id": "UCwaS8_S7kMiKA3izlTWHbQg",
+      "name": "Maria Marionette 【NIJISANJI EN】",
+      "org": "Nijisanji",
+      "suborg": "5aEN ILUNA",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/Q2fKA6MbNRvVzMKcM4BoJvoOBH73hIbt1FrK8BBHsrzraMel514sP_9IcW3MBOsfZOO6qNd_EA=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Maria Marionette"
     }
   },
   {
@@ -720,29 +782,6 @@
     }
   },
   {
-    "id": "59EByrvhE_w",
-    "title": "【3D LIVE】WOLF DREAM ✨ 重大告知&ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
-    "type": "stream",
-    "topic_id": "Anniversary",
-    "published_at": "2026-12-03T12:14:01.000Z",
-    "available_at": "2026-12-07T10:57:47.000Z",
-    "duration": 3643,
-    "status": "past",
-    "songcount": 10,
-    "live_tl_count": {
-      "en": 108
-    },
-    "channel": {
-      "id": "UCp-5t9SrOQwXMU7iIjQfARg",
-      "name": "Mio Channel 大神ミオ",
-      "org": "Hololive",
-      "suborg": "d_GAMERS",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/JV8VdQFA7eZk5H1cRxHyIdLKQ5wD6EBywjxLzrne2EpY9LSiVgtapvh0iQA6plVNxdIKNxK0NRU=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Ookami Mio"
-    }
-  },
-  {
     "id": "FEbHRth3-1k",
     "title": "【UNARCHIVED KARAOKE】a bit of singing before i sleep",
     "type": "stream",
@@ -1266,26 +1305,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/V1Ow-KEzUUTOpE6dp3oQzxRAH1t-zwkfnlG8lGG6TbJ5SLPyfNXCSH3xAGVmaDEZfNA4xe4kJQ=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Nerissa Ravencroft"
-    }
-  },
-  {
-    "id": "q1YB-RVa1vU",
-    "title": "【#MariringBdayLive】Stage of The Marionette【Maria Marionette | NIJISANJI EN】",
-    "type": "stream",
-    "topic_id": "Birthday",
-    "published_at": "2026-11-29T17:04:26.000Z",
-    "available_at": "2026-12-07T10:59:07.000Z",
-    "duration": 3304,
-    "status": "past",
-    "songcount": 8,
-    "channel": {
-      "id": "UCwaS8_S7kMiKA3izlTWHbQg",
-      "name": "Maria Marionette 【NIJISANJI EN】",
-      "org": "Nijisanji",
-      "suborg": "5aEN ILUNA",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/Q2fKA6MbNRvVzMKcM4BoJvoOBH73hIbt1FrK8BBHsrzraMel514sP_9IcW3MBOsfZOO6qNd_EA=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Maria Marionette"
     }
   },
   {
@@ -3431,26 +3450,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/YuUoz9D6C6cKCujiVYy_sWYYfLGPl52L4KKnq00SsKVzeBjAmN-NzHZFMx8niLhe_31qV5E9=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Koganei Niko"
-    }
-  },
-  {
-    "id": "N0zOqrloArU",
-    "title": "【歌枠】リクエスト歌枠∼!【轟はじめ/ホロライブReGLOSS】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-11-02T13:21:20.000Z",
-    "available_at": "2026-11-02T11:30:43.000Z",
-    "duration": 4779,
-    "status": "past",
-    "songcount": 12,
-    "channel": {
-      "id": "UC1iA6_NT4mtAcIII6ygrvCw",
-      "name": "Hajime Ch. 轟はじめ ‐ ReGLOSS",
-      "org": "Hololive",
-      "suborg": "taDEV_IS ReGLOSS",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/IwEr_84NWbwSIRj6ZG3pt0yBieCqPcUwG978KkMw1HiVtorKvHhX3ZaLqOndMAfSU8S9aJw=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Todoroki Hajime"
     }
   },
   {
