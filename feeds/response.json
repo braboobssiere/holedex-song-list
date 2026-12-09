@@ -5,9 +5,9 @@
     "type": "stream",
     "topic_id": "Anniversary",
     "published_at": "2026-12-08T14:58:53.000Z",
-    "available_at": "2026-12-09T03:00:00.000Z",
+    "available_at": "2026-12-09T02:57:00.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCozx5csNhCx1wsVq3SZVkBQ",
       "name": "holoAN room (ホロアナ)",
@@ -44,8 +44,11 @@
     "topic_id": "3D_Stream",
     "published_at": "2026-12-08T11:05:32.000Z",
     "available_at": "2026-12-09T01:30:40.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 6644,
+    "status": "past",
+    "live_tl_count": {
+      "en": 11
+    },
     "channel": {
       "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "name": "Octavio Ch. HOLOSTARS-EN",
@@ -106,6 +109,7 @@
     "available_at": "2026-12-08T14:02:22.000Z",
     "duration": 4326,
     "status": "past",
+    "songcount": 8,
     "live_tl_count": {
       "en": 39
     },
