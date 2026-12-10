@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-10T09:56:45.626Z</updated>
+  <updated>2026-12-10T10:26:40.761Z</updated>
+
+  <entry>
+    <id>urn:uuid:cb9b8a5e-dffd-5c13-b470-17ae5fe5380c</id>
+    <title><![CDATA[Tadaima Okaeri Kaereru Basho]]></title>
+    <link href="https://youtu.be/LC7IjDGf9ic" rel="alternate" type="text/html"/>
+    <published>2026-12-10T10:01:24.000Z</published>
+    <updated>2026-12-10T10:01:24.000Z</updated>
+    <author>
+      <name>Pekora Ch. 兎田ぺこら</name>
+      <uri>https://www.youtube.com/channel/UC1DCedRgGHBdm81E1llLhOQ</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=LC7IjDGf9ic 【LIVE on &lt;t:1796896884:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/LC7IjDGf9ic/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:6b833c2b-58ff-57be-9de9-d6b312a89481</id>
@@ -885,20 +899,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=mXZ0xmZ1f74 【LIVE on &lt;t:1795521607:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/mXZ0xmZ1f74/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:6b1e3eda-3930-50a6-a459-44ddc1af293b</id>
-    <title><![CDATA[Reverberate]]></title>
-    <link href="https://youtu.be/d0BQcf-XG0Y" rel="alternate" type="text/html"/>
-    <published>2026-11-23T15:03:14.000Z</published>
-    <updated>2026-11-23T15:03:14.000Z</updated>
-    <author>
-      <name>Riona Ch. 響咲リオナ - FLOW GLOW</name>
-      <uri>https://www.youtube.com/channel/UC9LSiN9hXI55svYEBrrK-tw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=d0BQcf-XG0Y 【LIVE on &lt;t:1795446194:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/d0BQcf-XG0Y/maxresdefault.jpg"/>
   </entry>
 
   <entry>
