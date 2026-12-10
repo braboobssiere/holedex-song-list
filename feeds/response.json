@@ -478,9 +478,12 @@
     "type": "stream",
     "topic_id": "Birthday",
     "published_at": "2026-12-07T13:32:11.000Z",
-    "available_at": "2026-12-10T14:30:00.000Z",
+    "available_at": "2026-12-10T14:33:59.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
+    "live_tl_count": {
+      "en": 25
+    },
     "channel": {
       "id": "UChpRPsAeSZn5DistGacR3iA",
       "name": "ACHRORA - mekPark",
