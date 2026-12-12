@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-12T14:56:46.651Z</updated>
+  <updated>2026-12-12T15:26:38.969Z</updated>
+
+  <entry>
+    <id>urn:uuid:04accec7-260c-5e23-95bf-9400fd708eb4</id>
+    <title><![CDATA[Rainmaker]]></title>
+    <link href="https://youtu.be/KMtCoyrsyAE" rel="alternate" type="text/html"/>
+    <published>2026-12-12T15:00:23.000Z</published>
+    <updated>2026-12-12T15:00:23.000Z</updated>
+    <author>
+      <name>Kobo Kanaeru Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UCjLEmnpCNeisMxy134KPwWw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=KMtCoyrsyAE 【LIVE on &lt;t:1797087623:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/KMtCoyrsyAE/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:653de0ad-40dc-5d8a-a088-187cb31ab1ae</id>
@@ -941,20 +955,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=o5ZMTL5zeA0 【LIVE on &lt;t:1795791604:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/o5ZMTL5zeA0/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:ab954e75-8fe9-54db-a51a-1833dacd0679</id>
-    <title><![CDATA[残念上等ラプソディ]]></title>
-    <link href="https://youtu.be/Gw-O3y8lbZA" rel="alternate" type="text/html"/>
-    <published>2026-11-26T15:00:33.000Z</published>
-    <updated>2026-11-26T15:00:33.000Z</updated>
-    <author>
-      <name>Laplus ch. ラプラス・ダークネス - holoX -</name>
-      <uri>https://www.youtube.com/channel/UCENwRMx5Yh42zWpzURebzTw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=Gw-O3y8lbZA 【LIVE on &lt;t:1795705233:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Gw-O3y8lbZA/maxresdefault.jpg"/>
   </entry>
 
   <entry>
