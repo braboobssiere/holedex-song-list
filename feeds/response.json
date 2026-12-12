@@ -5,9 +5,12 @@
     "type": "stream",
     "topic_id": "Birthday",
     "published_at": "2026-12-12T12:19:36.000Z",
-    "available_at": "2026-12-12T14:30:00.000Z",
+    "available_at": "2026-12-12T14:32:39.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
+    "live_tl_count": {
+      "en": 45
+    },
     "channel": {
       "id": "UC7fk0CB07ly8oSl0aqKkqFg",
       "name": "Nakiri Ayame Ch. 百鬼あやめ",
@@ -178,6 +181,28 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/F891KmsWcmA-_LLQJuh0lQXn-gSf1CXnOgzvyoNYdm07e0BqldmGwX1RQe9Rpg3WavqKEMAREw=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "UNIT B [Pre-Debut]"
+    }
+  },
+  {
+    "id": "6psyDBOxMpE",
+    "title": "【オフコラボ】りらら生誕日跨ぎ配信🎂✨お誕生日の瞬間をみんなと一緒に過ごしたい🎉✨【#ACHRORA #ACHRORAコラボ】",
+    "type": "stream",
+    "topic_id": "Birthday",
+    "published_at": "2026-12-10T18:55:04.000Z",
+    "available_at": "2026-12-10T14:33:59.000Z",
+    "duration": 3373,
+    "status": "past",
+    "live_tl_count": {
+      "en": 72
+    },
+    "channel": {
+      "id": "UChpRPsAeSZn5DistGacR3iA",
+      "name": "ACHRORA - mekPark",
+      "org": "Hololive",
+      "suborg": "v_mekPark",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "ACHRORA"
     }
   },
   {
@@ -752,28 +777,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/dY6WTtYvc9ocqLWnyTXaGBiZSa_uIYEU7FEqGF8u3Ivbu3d3YBj2NJfls6dn_EvkvIAlr2ztfA=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Astel Leda"
-    }
-  },
-  {
-    "id": "6psyDBOxMpE",
-    "title": "【オフコラボ】りらら生誕日跨ぎ配信🎂✨お誕生日の瞬間をみんなと一緒に過ごしたい🎉✨【#ACHRORA #ACHRORAコラボ】",
-    "type": "stream",
-    "topic_id": "Birthday",
-    "published_at": "2026-12-07T13:32:11.000Z",
-    "available_at": "2026-12-10T14:33:59.000Z",
-    "duration": 3368,
-    "status": "past",
-    "live_tl_count": {
-      "en": 72
-    },
-    "channel": {
-      "id": "UChpRPsAeSZn5DistGacR3iA",
-      "name": "ACHRORA - mekPark",
-      "org": "Hololive",
-      "suborg": "v_mekPark",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "ACHRORA"
     }
   },
   {
