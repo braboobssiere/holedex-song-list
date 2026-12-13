@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-13T08:26:33.847Z</updated>
+  <updated>2026-12-13T08:56:39.255Z</updated>
+
+  <entry>
+    <id>urn:uuid:a55d5300-2dd7-5e3c-8d17-cc38e77bf51e</id>
+    <title><![CDATA[【ACAPELLA】 Stellar Stellar by Hoshimachi Suisei 【Serena Starstruck | Stellar Verse Productions】]]></title>
+    <link href="https://youtu.be/v-mJACvz_lk" rel="alternate" type="text/html"/>
+    <published>2026-12-13T08:28:52.000Z</published>
+    <updated>2026-12-13T08:28:52.000Z</updated>
+    <author>
+      <name>Serena Starstruck Ch. 【SVP】</name>
+      <uri>https://www.youtube.com/channel/UCRDKWD6xNd9IRathedwmEgw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=v-mJACvz_lk 【LIVE on &lt;t:1797150532:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/v-mJACvz_lk/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:04accec7-260c-5e23-95bf-9400fd708eb4</id>
@@ -1417,20 +1431,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=AFBJLmEjrQ0 【LIVE on &lt;t:1793876481:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/AFBJLmEjrQ0/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:6ccd54c4-cb88-586c-bb6d-2efacb76796f</id>
-    <title><![CDATA[【歌枠】はじめての個人歌枠🎤💐アイドルを目指す第一歩🎀歌って語りたい‼️【#琉海垣りらら #りららだいびんぐ】]]></title>
-    <link href="https://youtu.be/1dnTeOVuCw4" rel="alternate" type="text/html"/>
-    <published>2026-11-04T15:53:48.000Z</published>
-    <updated>2026-11-04T12:12:38.000Z</updated>
-    <author>
-      <name>ACHRORA - mekPark</name>
-      <uri>https://www.youtube.com/channel/UChpRPsAeSZn5DistGacR3iA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=1dnTeOVuCw4 【LIVE on &lt;t:1793794358:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/1dnTeOVuCw4/maxresdefault.jpg"/>
   </entry>
 
   <entry>
