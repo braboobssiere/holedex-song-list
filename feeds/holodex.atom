@@ -3,7 +3,49 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-15T10:56:27.397Z</updated>
+  <updated>2026-12-15T11:26:38.927Z</updated>
+
+  <entry>
+    <id>urn:uuid:e8c4cec9-34c2-5cdd-9d16-fb5744a906c6</id>
+    <title><![CDATA[【Original】Observer/水宮枢【officialMV】]]></title>
+    <link href="https://youtu.be/MrNlGFWm5e4" rel="alternate" type="text/html"/>
+    <published>2026-12-15T11:00:16.000Z</published>
+    <updated>2026-12-15T11:00:16.000Z</updated>
+    <author>
+      <name>Su Ch. 水宮枢 - FLOW GLOW</name>
+      <uri>https://www.youtube.com/channel/UCjk2nKmHzgH5Xy-C5qYRd5A</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=MrNlGFWm5e4 【LIVE on &lt;t:1797332416:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/MrNlGFWm5e4/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:9c988b00-890d-52a7-a5b0-928ab6734151</id>
+    <title><![CDATA[【ホロドリ】『Bloomin'』大空スバル (Official Music Video)]]></title>
+    <link href="https://youtu.be/gEh6yfGcnsQ" rel="alternate" type="text/html"/>
+    <published>2026-12-15T11:00:10.000Z</published>
+    <updated>2026-12-15T11:00:10.000Z</updated>
+    <author>
+      <name>hololive Dreams ホロライブドリームス</name>
+      <uri>https://www.youtube.com/channel/UCawGfU44CZxd2ZVf_VGijbA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=gEh6yfGcnsQ 【LIVE on &lt;t:1797332410:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/gEh6yfGcnsQ/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:8cf7b55f-9a12-51a0-a0b9-8f68c4223c9f</id>
+    <title><![CDATA[【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】]]></title>
+    <link href="https://youtu.be/ALtS1P86xpE" rel="alternate" type="text/html"/>
+    <published>2026-12-15T10:57:31.000Z</published>
+    <updated>2026-12-15T12:00:00.000Z</updated>
+    <author>
+      <name>Luna Ch. 姫森ルーナ</name>
+      <uri>https://www.youtube.com/channel/UCa9Y57gfeY0Zro_noHRVrnw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=ALtS1P86xpE 【LIVE on &lt;t:1797336000:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/ALtS1P86xpE/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:ccde7b8a-1072-522a-b6e6-05c1ebb5180f</id>
@@ -888,20 +930,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:98be350c-2fda-5c5c-9805-4f0867a5e8c6</id>
-    <title><![CDATA[【アニメMV】 My Horizon -TV Size- || HAKOS BAELZ]]></title>
-    <link href="https://youtu.be/A9gZCW5G4ew" rel="alternate" type="text/html"/>
-    <published>2026-11-29T15:00:07.000Z</published>
-    <updated>2026-11-29T15:00:07.000Z</updated>
-    <author>
-      <name>Hakos Baelz Ch. hololive</name>
-      <uri>https://www.youtube.com/channel/UCgmPnx-EEeOrZSg5Tiw7ZRQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=A9gZCW5G4ew 【LIVE on &lt;t:1795964407:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/A9gZCW5G4ew/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:1f6fa796-b123-587e-8400-4b02fc46459c</id>
     <title><![CDATA[【ROCK N' RAWR PARTY】fluffy songs for your heart + announcement🐾【FUWAMOCO|告知あり】]]></title>
     <link href="https://youtu.be/Z3PNCxMSFwI" rel="alternate" type="text/html"/>
@@ -941,20 +969,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=3NyUSYm4wm8 【LIVE on &lt;t:1795863811:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/3NyUSYm4wm8/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:15102816-7174-52a3-8221-9e8ebc575ece</id>
-    <title><![CDATA[【オリジナル曲】好きにしてやる/虎金妃笑虎]]></title>
-    <link href="https://youtu.be/R20juZiqbEk" rel="alternate" type="text/html"/>
-    <published>2026-11-28T12:10:22.000Z</published>
-    <updated>2026-11-28T12:10:22.000Z</updated>
-    <author>
-      <name>Niko Ch. 虎金妃笑虎 - FLOW GLOW</name>
-      <uri>https://www.youtube.com/channel/UCuI_opAVX6qbxZY-a-AxFuQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=R20juZiqbEk 【LIVE on &lt;t:1795867822:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/R20juZiqbEk/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1403,20 +1417,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=3oBg4Cs7inY 【LIVE on &lt;t:1793967624:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/3oBg4Cs7inY/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:068f7701-1cac-5055-b0aa-31c21e9cc8a3</id>
-    <title><![CDATA[趣味全開カラオケ歌枠 邦ロック編【宙科そぴあ/ホロライブ/アソビ★まわり隊!】]]></title>
-    <link href="https://youtu.be/AFBJLmEjrQ0" rel="alternate" type="text/html"/>
-    <published>2026-11-05T12:49:51.000Z</published>
-    <updated>2026-11-05T11:01:21.000Z</updated>
-    <author>
-      <name>Sopia Ch. 宙科そぴあ ‐ アソビ★まわり隊!</name>
-      <uri>https://www.youtube.com/channel/UCROQtXcp2loQEmvpe5rhJzQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=AFBJLmEjrQ0 【LIVE on &lt;t:1793876481:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/AFBJLmEjrQ0/maxresdefault.jpg"/>
   </entry>
 
   <entry>
