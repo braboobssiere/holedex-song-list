@@ -3,7 +3,105 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-16T14:56:30.842Z</updated>
+  <updated>2026-12-16T15:26:50.203Z</updated>
+
+  <entry>
+    <id>urn:uuid:7cc45157-6dd3-5a2d-a17d-a88f4216a844</id>
+    <title><![CDATA[ふたりはだぶちーず!]]></title>
+    <link href="https://youtu.be/d8xC8I5RpW8" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:02:27.000Z</published>
+    <updated>2026-12-16T15:02:27.000Z</updated>
+    <author>
+      <name>Miko Ch. さくらみこ</name>
+      <uri>https://www.youtube.com/channel/UC-hM6YJuNYVAmUWxeIr9FeA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=d8xC8I5RpW8 【LIVE on &lt;t:1797433347:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/d8xC8I5RpW8/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:8ee7ea3d-70b2-523d-a1e5-dc7e2d0eaea7</id>
+    <title><![CDATA[ぺこらいざー]]></title>
+    <link href="https://youtu.be/G116CvV4kOU" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:02:21.000Z</published>
+    <updated>2026-12-16T15:02:21.000Z</updated>
+    <author>
+      <name>Pekora Ch. 兎田ぺこら</name>
+      <uri>https://www.youtube.com/channel/UC1DCedRgGHBdm81E1llLhOQ</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=G116CvV4kOU 【LIVE on &lt;t:1797433341:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/G116CvV4kOU/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:02cf42d8-bbd7-5064-bc79-c88bfeb016a7</id>
+    <title><![CDATA[Halulu]]></title>
+    <link href="https://youtu.be/_sWkvSTysnc" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:00:36.000Z</published>
+    <updated>2026-12-16T15:00:36.000Z</updated>
+    <author>
+      <name>Pavolia Reine Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UChgTyjG-pdNvxxhdsXfHQ5Q</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=_sWkvSTysnc 【LIVE on &lt;t:1797433236:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/_sWkvSTysnc/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:a4f5d8ad-d9d2-5130-9ae0-5b830aa0251c</id>
+    <title><![CDATA[前略、君に捧げるらびゅそんぐ!]]></title>
+    <link href="https://youtu.be/aJq_bfvjXkw" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:00:35.000Z</published>
+    <updated>2026-12-16T15:00:35.000Z</updated>
+    <author>
+      <name>Nene Ch.桃鈴ねね</name>
+      <uri>https://www.youtube.com/channel/UCAWSyEs_Io8MtpY3m-zqILA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=aJq_bfvjXkw 【LIVE on &lt;t:1797433235:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/aJq_bfvjXkw/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:ff57fb38-4ef4-5236-a86a-0799c65aab6f</id>
+    <title><![CDATA[微熱]]></title>
+    <link href="https://youtu.be/R3IZIALwBgA" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:00:14.000Z</published>
+    <updated>2026-12-16T15:00:14.000Z</updated>
+    <author>
+      <name>Roboco Ch. - ロボ子</name>
+      <uri>https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=R3IZIALwBgA 【LIVE on &lt;t:1797433214:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/R3IZIALwBgA/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:dd0c3452-ff43-5dad-bc64-46c89454a47e</id>
+    <title><![CDATA[Burning hope]]></title>
+    <link href="https://youtu.be/kbuJ_IUbgTE" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:00:08.000Z</published>
+    <updated>2026-12-16T15:00:08.000Z</updated>
+    <author>
+      <name>IRyS Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UC8rcEBzJSleTkf_-agPM20g</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=kbuJ_IUbgTE 【LIVE on &lt;t:1797433208:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/kbuJ_IUbgTE/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:a6fc7d91-fe2c-54b5-aae7-c0aeb78965aa</id>
+    <title><![CDATA[Holiday Dream]]></title>
+    <link href="https://youtu.be/lrFaPcuwC4g" rel="alternate" type="text/html"/>
+    <published>2026-12-16T15:00:01.000Z</published>
+    <updated>2026-12-16T15:00:01.000Z</updated>
+    <author>
+      <name>Miko Ch. さくらみこ</name>
+      <uri>https://www.youtube.com/channel/UC-hM6YJuNYVAmUWxeIr9FeA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=lrFaPcuwC4g 【LIVE on &lt;t:1797433201:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/lrFaPcuwC4g/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:0dbde74f-5179-52bd-bbe0-26f75d26c8a1</id>
@@ -692,132 +790,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:ca24d2d6-3845-59a3-bebd-b13cc1c15a01</id>
-    <title><![CDATA[推したら引けない恋でした]]></title>
-    <link href="https://youtu.be/zueUP8ah2Tw" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:36.000Z</published>
-    <updated>2026-12-01T15:00:36.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=zueUP8ah2Tw 【LIVE on &lt;t:1796137236:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/zueUP8ah2Tw/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:51cab75c-787a-5926-9ae5-6c4ad1968e1d</id>
-    <title><![CDATA[管制塔より]]></title>
-    <link href="https://youtu.be/PjypjBVrRw4" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:33.000Z</published>
-    <updated>2026-12-01T15:00:33.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=PjypjBVrRw4 【LIVE on &lt;t:1796137233:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/PjypjBVrRw4/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:6332effc-4857-59b3-a406-6301af62e3be</id>
-    <title><![CDATA[絶対宣言⭐︎マヨフェスト]]></title>
-    <link href="https://youtu.be/SFqsxwgNQ_E" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:32.000Z</published>
-    <updated>2026-12-01T15:00:32.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=SFqsxwgNQ_E 【LIVE on &lt;t:1796137232:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/SFqsxwgNQ_E/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:06fca110-d65b-59d8-a8fe-c3b53dc3347c</id>
-    <title><![CDATA[もふもふは正義]]></title>
-    <link href="https://youtu.be/IGXIS3hIebQ" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:31.000Z</published>
-    <updated>2026-12-01T15:00:31.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=IGXIS3hIebQ 【LIVE on &lt;t:1796137231:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/IGXIS3hIebQ/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:6e787802-f5da-5b2f-8a66-84578d4937df</id>
-    <title><![CDATA[NaN GAME]]></title>
-    <link href="https://youtu.be/8Vmo-9tgTCg" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:29.000Z</published>
-    <updated>2026-12-01T15:00:29.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=8Vmo-9tgTCg 【LIVE on &lt;t:1796137229:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/8Vmo-9tgTCg/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:6fe19485-7267-5978-bf7b-b24316b83d30</id>
-    <title><![CDATA[LꨄVE Y⌬U IN VIꨄARIUM]]></title>
-    <link href="https://youtu.be/vTunVcfDvYw" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:24.000Z</published>
-    <updated>2026-12-01T15:00:24.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=vTunVcfDvYw 【LIVE on &lt;t:1796137224:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/vTunVcfDvYw/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:15b12044-ede8-5945-8548-33dcb2545e17</id>
-    <title><![CDATA[ピンクになっちゃえ]]></title>
-    <link href="https://youtu.be/AwgJuUPw8nM" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:11.000Z</published>
-    <updated>2026-12-01T15:00:11.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=AwgJuUPw8nM 【LIVE on &lt;t:1796137211:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/AwgJuUPw8nM/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:b8f25042-78e5-5427-86f6-189171f748b8</id>
-    <title><![CDATA[VOICE]]></title>
-    <link href="https://youtu.be/Iapcvf2wt3E" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:09.000Z</published>
-    <updated>2026-12-01T15:00:09.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=Iapcvf2wt3E 【LIVE on &lt;t:1796137209:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Iapcvf2wt3E/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:79272a13-90f7-5f21-8419-49d3a34df936</id>
-    <title><![CDATA[爆ラブ+ケミストリー]]></title>
-    <link href="https://youtu.be/XdoYXQCwirs" rel="alternate" type="text/html"/>
-    <published>2026-12-01T15:00:02.000Z</published>
-    <updated>2026-12-01T15:00:02.000Z</updated>
-    <author>
-      <name>Koyori ch. 博衣こより - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=XdoYXQCwirs 【LIVE on &lt;t:1796137202:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/XdoYXQCwirs/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:1ca93e51-199d-5c81-8d7e-e3f0dc25ef7d</id>
     <title><![CDATA[円周率ASMR【宙科そぴあ/ホロライブ/アソビ★まわり隊!】]]></title>
     <link href="https://youtu.be/h13qj14fRAQ" rel="alternate" type="text/html"/>
@@ -874,34 +846,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:cf9e3123-88d5-5386-a538-bcd8a17cb73f</id>
-    <title><![CDATA[PLAY DICE! || HAKOS BAELZ LIVE 【#RatIdol3D】]]></title>
-    <link href="https://youtu.be/GswLieVO22Y" rel="alternate" type="text/html"/>
-    <published>2026-11-30T15:00:39.000Z</published>
-    <updated>2026-11-30T15:00:39.000Z</updated>
-    <author>
-      <name>Hakos Baelz Ch. hololive</name>
-      <uri>https://www.youtube.com/channel/UCgmPnx-EEeOrZSg5Tiw7ZRQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=GswLieVO22Y 【LIVE on &lt;t:1796050839:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/GswLieVO22Y/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:21852733-56c1-51a4-890f-138d943adf49</id>
-    <title><![CDATA[カイセイノウタ]]></title>
-    <link href="https://youtu.be/fjWpdmF5SoE" rel="alternate" type="text/html"/>
-    <published>2026-11-30T15:00:14.000Z</published>
-    <updated>2026-11-30T15:00:14.000Z</updated>
-    <author>
-      <name>Iroha ch. 風真いろは - holoX -</name>
-      <uri>https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=fjWpdmF5SoE 【LIVE on &lt;t:1796050814:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/fjWpdmF5SoE/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:bb7fe6d8-7c35-5fbb-80b4-5e1d88f4a94e</id>
     <title><![CDATA[【歌枠】昭和歌謡歌枠やるにぇええええええええぇえええええええ‼🎙【ホロライブ/さくらみこ】]]></title>
     <link href="https://youtu.be/Acda1E6qjyc" rel="alternate" type="text/html"/>
@@ -927,34 +871,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=N6QPIKudFmM 【LIVE on &lt;t:1796032688:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/N6QPIKudFmM/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:69aeb3e1-45bb-507b-9e4f-e1315301449f</id>
-    <title><![CDATA[[Waltz and Jam] Seven Seasons (feat. Nerissa Ravencroft) | Official MV]]></title>
-    <link href="https://youtu.be/-m7Ae-BjVNU" rel="alternate" type="text/html"/>
-    <published>2026-11-30T01:00:16.000Z</published>
-    <updated>2026-11-30T01:00:16.000Z</updated>
-    <author>
-      <name>Nerissa Ravencroft Ch. hololive</name>
-      <uri>https://www.youtube.com/channel/UC_sFNM0z0MWm9A6WlKPuMMg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=-m7Ae-BjVNU 【LIVE on &lt;t:1796000416:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/-m7Ae-BjVNU/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:f5a103d0-5941-5b8b-b0a4-61455bc4c1dd</id>
-    <title><![CDATA[Gratitune]]></title>
-    <link href="https://youtu.be/mCrVExul35w" rel="alternate" type="text/html"/>
-    <published>2026-11-29T15:00:31.000Z</published>
-    <updated>2026-11-29T15:00:31.000Z</updated>
-    <author>
-      <name>hololive ReGLOSS</name>
-      <uri>https://www.youtube.com/channel/UC10wVt6hoQiwySRhz7RdOUA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=mCrVExul35w 【LIVE on &lt;t:1795964431:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/mCrVExul35w/maxresdefault.jpg"/>
   </entry>
 
   <entry>
