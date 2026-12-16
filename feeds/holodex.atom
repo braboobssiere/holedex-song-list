@@ -3,7 +3,21 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-16T17:56:35.044Z</updated>
+  <updated>2026-12-16T18:26:42.675Z</updated>
+
+  <entry>
+    <id>urn:uuid:ff81a231-c882-5a17-8f3d-328991afa79a</id>
+    <title><![CDATA[【企画発表】リオニコでクリスマスにとある企画やります歌枠🎤【響咲リオナ 虎金妃笑虎/ホロライブ】]]></title>
+    <link href="https://youtu.be/VgpX22UmxOw" rel="alternate" type="text/html"/>
+    <published>2026-12-16T16:43:22.000Z</published>
+    <updated>2026-12-17T12:00:00.000Z</updated>
+    <author>
+      <name>Riona Ch. 響咲リオナ - FLOW GLOW</name>
+      <uri>https://www.youtube.com/channel/UC9LSiN9hXI55svYEBrrK-tw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=VgpX22UmxOw 【LIVE on &lt;t:1797508800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/VgpX22UmxOw/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:7cc45157-6dd3-5a2d-a17d-a88f4216a844</id>
@@ -101,6 +115,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=lrFaPcuwC4g 【LIVE on &lt;t:1797433201:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/lrFaPcuwC4g/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:701f7012-5616-54b2-ae2c-28bb3ab1c3df</id>
+    <title><![CDATA[【昭和アイドル歌枠】令和に響け!儚いさやなの昭和アイドルソング歌枠🎤✨  #墨汐さやな #さやな時間]]></title>
+    <link href="https://youtu.be/91a4g6ia130" rel="alternate" type="text/html"/>
+    <published>2026-12-16T12:36:41.000Z</published>
+    <updated>2026-12-17T12:00:00.000Z</updated>
+    <author>
+      <name>ACHRORA - mekPark</name>
+      <uri>https://www.youtube.com/channel/UChpRPsAeSZn5DistGacR3iA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=91a4g6ia130 【LIVE on &lt;t:1797508800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/91a4g6ia130/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1308,20 +1336,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:cbec62f6-40ea-53e8-8837-ca799dd78ee0</id>
-    <title><![CDATA[【ゲリラ弾き語り】ミラさん生誕前💛リクエスト曲歌います🪼【 #UNIT_B / #清澄ライラ】]]></title>
-    <link href="https://youtu.be/s4bEiaJEljQ" rel="alternate" type="text/html"/>
-    <published>2026-11-09T13:07:23.000Z</published>
-    <updated>2026-11-09T11:01:57.000Z</updated>
-    <author>
-      <name>UNIT B (Pre-Debut) - mekPark</name>
-      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=s4bEiaJEljQ 【LIVE on &lt;t:1794222117:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/s4bEiaJEljQ/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:0377a67f-b939-5cb9-a0db-4a9ba34fc093</id>
     <title><![CDATA[【📢 重大発表 🔥】 BOUNCE BACK!【#FG2周年】]]></title>
     <link href="https://youtu.be/48hUYLrV8bE" rel="alternate" type="text/html"/>
@@ -1347,20 +1361,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=Gr9kcxof0X4 【LIVE on &lt;t:1794056448:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Gr9kcxof0X4/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:75cd4519-4400-54a7-8199-ed391d94aab1</id>
-    <title><![CDATA[【睡眠導入】弾き語り&オカリナ練習です🌳【 #UNIT_B / #清澄ライラ】]]></title>
-    <link href="https://youtu.be/3oBg4Cs7inY" rel="alternate" type="text/html"/>
-    <published>2026-11-06T14:33:03.000Z</published>
-    <updated>2026-11-06T12:20:24.000Z</updated>
-    <author>
-      <name>UNIT B (Pre-Debut) - mekPark</name>
-      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=3oBg4Cs7inY 【LIVE on &lt;t:1793967624:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/3oBg4Cs7inY/maxresdefault.jpg"/>
   </entry>
 
   <entry>
