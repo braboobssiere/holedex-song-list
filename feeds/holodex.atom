@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-16T14:26:33.130Z</updated>
+  <updated>2026-12-16T14:56:30.842Z</updated>
 
   <entry>
     <id>urn:uuid:0dbde74f-5179-52bd-bbe0-26f75d26c8a1</id>
@@ -59,6 +59,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=ALtS1P86xpE 【LIVE on &lt;t:1797335887:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/ALtS1P86xpE/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:ea2b560a-7063-50d8-a898-50885f71e2c5</id>
+    <title><![CDATA[【耐久】高評価5000なるまで告知できません歌枠!!!!!【 #UNIT_B / #清澄ライラ】]]></title>
+    <link href="https://youtu.be/09cSB6oBCjM" rel="alternate" type="text/html"/>
+    <published>2026-12-15T08:34:47.000Z</published>
+    <updated>2026-12-17T08:30:00.000Z</updated>
+    <author>
+      <name>UNIT B (Pre-Debut) - mekPark</name>
+      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=09cSB6oBCjM 【LIVE on &lt;t:1797496200:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/09cSB6oBCjM/maxresdefault.jpg"/>
   </entry>
 
   <entry>
