@@ -63,8 +63,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-16T16:43:22.000Z",
     "available_at": "2026-12-17T12:00:24.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 3868,
+    "status": "past",
     "channel": {
       "id": "UC9LSiN9hXI55svYEBrrK-tw",
       "name": "Riona Ch. 響咲リオナ - FLOW GLOW",
@@ -408,6 +408,25 @@
     }
   },
   {
+    "id": "ALtS1P86xpE",
+    "title": "【 歌枠 】ゲリラでふなふな『J-POP冬の懐うた』歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-15T13:42:50.000Z",
+    "available_at": "2026-12-15T11:58:07.000Z",
+    "duration": 5933,
+    "status": "past",
+    "channel": {
+      "id": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "name": "Luna Ch. 姫森ルーナ",
+      "org": "Hololive",
+      "suborg": "fa4th Generation (holoForce)",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/05zupy7ai3DW0mEmY3tSgkb4CGjHadAXG0bs_PSzg09l0_5MInPrG4Bh-ZRlAWcPncOe9cnQkQ=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Himemori Luna"
+    }
+  },
+  {
     "id": "FP3DluKPLCU",
     "title": "holo Indie 3周年記念スペシャル!Kaela先輩と!!",
     "type": "stream",
@@ -463,25 +482,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/xYBZ3SRfI0dFYmNmUCSvZJ19Jsr6ax6TZQA6Q4ynehOOmNS5TwlFaYXLHeaEEs7w11PtC6VmFu8=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "hololive Dreams"
-    }
-  },
-  {
-    "id": "ALtS1P86xpE",
-    "title": "【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-15T10:57:31.000Z",
-    "available_at": "2026-12-15T11:58:07.000Z",
-    "duration": 5933,
-    "status": "past",
-    "channel": {
-      "id": "UCa9Y57gfeY0Zro_noHRVrnw",
-      "name": "Luna Ch. 姫森ルーナ",
-      "org": "Hololive",
-      "suborg": "fa4th Generation (holoForce)",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/05zupy7ai3DW0mEmY3tSgkb4CGjHadAXG0bs_PSzg09l0_5MInPrG4Bh-ZRlAWcPncOe9cnQkQ=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Himemori Luna"
     }
   },
   {
