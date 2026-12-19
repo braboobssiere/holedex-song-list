@@ -3,7 +3,35 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-19T10:56:37.900Z</updated>
+  <updated>2026-12-19T11:26:54.607Z</updated>
+
+  <entry>
+    <id>urn:uuid:ecf9fcbe-62d4-5079-b8a3-038b0511c7e0</id>
+    <title><![CDATA[君のグレア / 清澄ライラ【demo】]]></title>
+    <link href="https://youtu.be/CpPkI5bdkZw" rel="alternate" type="text/html"/>
+    <published>2026-12-19T11:10:21.000Z</published>
+    <updated>2026-12-19T11:10:21.000Z</updated>
+    <author>
+      <name>UNIT B (Pre-Debut) - mekPark</name>
+      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=CpPkI5bdkZw 【LIVE on &lt;t:1797678621:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/CpPkI5bdkZw/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:ebdf7470-63f4-5eda-98fb-16b5c065c7a8</id>
+    <title><![CDATA[【ホロドリ】『ウィンターマジック』尾丸ポルカ (Official Music Video)]]></title>
+    <link href="https://youtu.be/pmsbKKBT2zQ" rel="alternate" type="text/html"/>
+    <published>2026-12-19T11:00:39.000Z</published>
+    <updated>2026-12-19T11:00:39.000Z</updated>
+    <author>
+      <name>hololive Dreams ホロライブドリームス</name>
+      <uri>https://www.youtube.com/channel/UCawGfU44CZxd2ZVf_VGijbA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=pmsbKKBT2zQ 【LIVE on &lt;t:1797678039:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/pmsbKKBT2zQ/maxresdefault.jpg"/>
+  </entry>
 
   <entry>
     <id>urn:uuid:7f336181-1c73-5db9-ba1b-d183c2940660</id>
@@ -45,20 +73,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=aSawOQ8BgoE 【LIVE on &lt;t:1797595204:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/aSawOQ8BgoE/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:ecf9fcbe-62d4-5079-b8a3-038b0511c7e0</id>
-    <title><![CDATA[君のグレア / 清澄ライラ【demo】]]></title>
-    <link href="https://youtu.be/CpPkI5bdkZw" rel="alternate" type="text/html"/>
-    <published>2026-12-18T10:13:49.000Z</published>
-    <updated>2026-12-19T11:15:00.000Z</updated>
-    <author>
-      <name>UNIT B (Pre-Debut) - mekPark</name>
-      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=CpPkI5bdkZw 【LIVE on &lt;t:1797678900:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/CpPkI5bdkZw/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -773,20 +787,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=4wS3WJCDolg 【LIVE on &lt;t:1796482806:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/4wS3WJCDolg/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:65b7c42f-dfff-5e4d-a2b4-e6e6867dac5c</id>
-    <title><![CDATA[【Original Song MV】exordium. 【Anya Melfissa】]]></title>
-    <link href="https://youtu.be/9DeHEdGWfAM" rel="alternate" type="text/html"/>
-    <published>2026-12-05T13:30:08.000Z</published>
-    <updated>2026-12-05T13:30:08.000Z</updated>
-    <author>
-      <name>Anya Melfissa Ch. hololive</name>
-      <uri>https://www.youtube.com/channel/UC727SQYUvx5pDDGQpTICNWg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=9DeHEdGWfAM 【LIVE on &lt;t:1796477408:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/9DeHEdGWfAM/maxresdefault.jpg"/>
   </entry>
 
   <entry>
