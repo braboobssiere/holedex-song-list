@@ -1,5 +1,24 @@
 [
   {
+    "id": "WEwKS7_ttKk",
+    "title": "OCTAVIO'S GRAND KARAOKE REBROADCAST D-1【UNARCHIVED】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-22T22:23:00.000Z",
+    "available_at": "2026-12-23T15:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
+      "name": "Octavio Ch. HOLOSTARS-EN",
+      "org": "Hololive",
+      "suborg": "oeHOLOSTARS English -ARMIS-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/ClHHOz-dZWdpgj2NuXdKjE8jdHnpkaKWENIUJboPQtIYClq47xlwD4Eh_GYH-dLSFz5QKEhe0zg=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Octavio"
+    }
+  },
+  {
     "id": "K7vKdOOX794",
     "title": "たいくつ♡ロマンティカ",
     "type": "stream",
@@ -71,6 +90,7 @@
     "available_at": "2026-12-22T12:00:10.000Z",
     "duration": 229,
     "status": "past",
+    "songcount": 1,
     "channel": {
       "id": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "name": "Koyori ch. 博衣こより - holoX -",
@@ -2993,29 +3013,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/w-0D87KiPH6FgFtJKtuodQYepQYJ-XHWMprRBNysqXpWN4FsyRZ4eweLg0xDgIHqThnWt7fD6w=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Achichi Mela"
-    }
-  },
-  {
-    "id": "W9sdsmlryIg",
-    "title": "【歌とか楽器】歌うならピアノかアカペラになるでしょう【ときのそら/ホロライブ】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-11-18T16:05:33.000Z",
-    "available_at": "2026-11-18T13:59:34.000Z",
-    "duration": 7214,
-    "status": "past",
-    "live_tl_count": {
-      "en": 26,
-      "ko": 158
-    },
-    "channel": {
-      "id": "UCp6993wxpyDPHUpavwDFqgg",
-      "name": "SoraCh. ときのそらチャンネル",
-      "org": "Hololive",
-      "suborg": "0v0th Generation",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/QptILcxFIY8S6gku6TUj7koTTOsWRhqEudcdXASpfzOJwHcxxxCyRbizQ7xt4DtALFqDa5Kh=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Tokino Sora"
     }
   },
   {
