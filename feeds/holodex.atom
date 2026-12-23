@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T14:56:35.125Z</updated>
+  <updated>2026-12-23T15:26:31.578Z</updated>
 
   <entry>
     <id>urn:uuid:520b78d2-6ac8-5f40-8c46-ca6d97783455</id>
@@ -17,6 +17,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=8lMFKsrNBqU 【LIVE on &lt;t:1798096800:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/8lMFKsrNBqU/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:52381775-f629-54d9-a0f8-38f750c640df</id>
+    <title><![CDATA[【 #ホロクリスマス歌枠リレー 】6時が好きな女のクリスマス歌枠リレー!【 桃鈴ねね / hololive 】]]></title>
+    <link href="https://youtu.be/aDeYH_Wp5wk" rel="alternate" type="text/html"/>
+    <published>2026-12-23T13:01:42.000Z</published>
+    <updated>2026-12-24T09:00:00.000Z</updated>
+    <author>
+      <name>Nene Ch.桃鈴ねね</name>
+      <uri>https://www.youtube.com/channel/UCAWSyEs_Io8MtpY3m-zqILA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=aDeYH_Wp5wk 【LIVE on &lt;t:1798102800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/aDeYH_Wp5wk/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -73,6 +87,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=Mb5GhzAxK9o 【LIVE on &lt;t:1798094400:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Mb5GhzAxK9o/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:7d848bbf-fda7-54c0-8073-9254a2bd3e60</id>
+    <title><![CDATA[盛り上がってるかあああ~~!!【#ホロクリスマス歌枠リレー】 #一条莉々華]]></title>
+    <link href="https://youtu.be/sniwe2J1m7w" rel="alternate" type="text/html"/>
+    <published>2026-12-23T03:14:49.000Z</published>
+    <updated>2026-12-24T09:20:00.000Z</updated>
+    <author>
+      <name>Ririka Ch. 一条莉々華 ‐ ReGLOSS</name>
+      <uri>https://www.youtube.com/channel/UCtyWhCj3AqKh2dXctLkDtng</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=sniwe2J1m7w 【LIVE on &lt;t:1798104000:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/sniwe2J1m7w/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1249,34 +1277,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=3NyUSYm4wm8 【LIVE on &lt;t:1795863811:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/3NyUSYm4wm8/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:14d431dc-5ab2-5ea9-9230-6bb3d6315356</id>
-    <title><![CDATA[深夜歌枠]]></title>
-    <link href="https://youtu.be/QJpTGSscW_4" rel="alternate" type="text/html"/>
-    <published>2026-11-24T16:35:26.000Z</published>
-    <updated>2026-11-24T15:03:11.000Z</updated>
-    <author>
-      <name>Matsuri Channel 夏色まつり</name>
-      <uri>https://www.youtube.com/channel/UCQ0UDLQCjY0rmuxCDE38FGg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=QJpTGSscW_4 【LIVE on &lt;t:1795532591:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/QJpTGSscW_4/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:8a340a81-3d85-5051-a15e-9dcb63512112</id>
-    <title><![CDATA[【 歌枠 】みんなに心配かけちゃったので歌でぶっとばそう!!!【 桃鈴ねね / hololive 】]]></title>
-    <link href="https://youtu.be/VWHVPoMD27o" rel="alternate" type="text/html"/>
-    <published>2026-11-23T10:32:45.000Z</published>
-    <updated>2026-11-23T09:01:47.000Z</updated>
-    <author>
-      <name>Nene Ch.桃鈴ねね</name>
-      <uri>https://www.youtube.com/channel/UCAWSyEs_Io8MtpY3m-zqILA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=VWHVPoMD27o 【LIVE on &lt;t:1795424507:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/VWHVPoMD27o/maxresdefault.jpg"/>
   </entry>
 
   <entry>
