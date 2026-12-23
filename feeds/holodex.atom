@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T18:56:28.992Z</updated>
+  <updated>2026-12-23T19:26:35.427Z</updated>
 
   <entry>
     <id>urn:uuid:225bbde3-e963-59ce-a71a-037418414f49</id>
@@ -227,6 +227,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=stEyOID7imE 【LIVE on &lt;t:1798101600:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/stEyOID7imE/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:739cbeb6-dfe0-562d-a8f1-fa9645bdcd6a</id>
+    <title><![CDATA[【 #ホロクリスマス歌枠リレー 】わためりーくりすます!今年も歌うよ🎤🐑【角巻わため/ホロライブ4期生】]]></title>
+    <link href="https://youtu.be/671VznP581g" rel="alternate" type="text/html"/>
+    <published>2026-12-23T00:19:03.000Z</published>
+    <updated>2026-12-24T13:20:00.000Z</updated>
+    <author>
+      <name>Watame Ch. 角巻わため</name>
+      <uri>https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=671VznP581g 【LIVE on &lt;t:1798118400:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/671VznP581g/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1263,20 +1277,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=M9yhoQhblEQ 【LIVE on &lt;t:1796385536:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/M9yhoQhblEQ/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:142ee0e0-4f68-5c0e-9bc8-badfd33d3c04</id>
-    <title><![CDATA[【#生スバル】歌枠やるしゅばあああああああああああああああああああああああああああああああああああ【ホロライブ/大空スバル】]]></title>
-    <link href="https://youtu.be/78wnR8uh5Ts" rel="alternate" type="text/html"/>
-    <published>2026-12-03T14:46:01.000Z</published>
-    <updated>2026-12-03T13:06:58.000Z</updated>
-    <author>
-      <name>Subaru Ch. 大空スバル</name>
-      <uri>https://www.youtube.com/channel/UCvzGlP9oQwU--Y0r9id_jnA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=78wnR8uh5Ts 【LIVE on &lt;t:1796303218:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/78wnR8uh5Ts/maxresdefault.jpg"/>
   </entry>
 
   <entry>
