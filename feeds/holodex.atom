@@ -3,21 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T06:56:32.998Z</updated>
-
-  <entry>
-    <id>urn:uuid:7b633c33-a340-5a8b-813f-19358fb5b11e</id>
-    <title><![CDATA[#ホロクリスマス歌枠リレー Xmas Karaoke Relay Time!!!【Pavolia Reine/hololive】]]></title>
-    <link href="https://youtu.be/xRfDW3Cckrw" rel="alternate" type="text/html"/>
-    <published>2026-12-23T06:18:48.000Z</published>
-    <updated>2026-12-23T13:40:00.000Z</updated>
-    <author>
-      <name>Pavolia Reine Ch. hololive</name>
-      <uri>https://www.youtube.com/channel/UChgTyjG-pdNvxxhdsXfHQ5Q</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=xRfDW3Cckrw 【LIVE on &lt;t:1798033200:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/xRfDW3Cckrw/maxresdefault.jpg"/>
-  </entry>
+  <updated>2026-12-23T07:26:31.259Z</updated>
 
   <entry>
     <id>urn:uuid:6b7cb04d-4e90-537a-8b1c-392bb9b44070</id>
@@ -129,6 +115,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=hMunRjXqQqo 【LIVE on &lt;t:1797933610:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/hMunRjXqQqo/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:7a28f41b-5c97-5b77-83ed-ea297e9707e7</id>
+    <title><![CDATA[PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE]]></title>
+    <link href="https://youtu.be/a69cS4Y2I5Q" rel="alternate" type="text/html"/>
+    <published>2026-12-22T09:13:10.000Z</published>
+    <updated>2026-12-24T01:00:00.000Z</updated>
+    <author>
+      <name>Nerissa Ravencroft Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UC_sFNM0z0MWm9A6WlKPuMMg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=a69cS4Y2I5Q 【LIVE on &lt;t:1798074000:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/a69cS4Y2I5Q/maxresdefault.jpg"/>
   </entry>
 
   <entry>
