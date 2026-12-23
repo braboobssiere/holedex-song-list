@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T20:26:46.209Z</updated>
+  <updated>2026-12-23T20:56:31.053Z</updated>
 
   <entry>
     <id>urn:uuid:225bbde3-e963-59ce-a71a-037418414f49</id>
@@ -203,7 +203,7 @@
 
   <entry>
     <id>urn:uuid:ccdac70d-9c16-54ad-8b55-2b31b348a6b3</id>
-    <title><![CDATA[【 #ホロクリスマス歌枠リレー 】【鷹嶺ルイ/ホロライブ】]]></title>
+    <title><![CDATA[【 #ホロクリスマス歌枠リレー 】ソロライブのあの曲歌うZE☆【鷹嶺ルイ/ホロライブ】]]></title>
     <link href="https://youtu.be/RSJ8h-RVnNw" rel="alternate" type="text/html"/>
     <published>2026-12-23T06:25:17.000Z</published>
     <updated>2026-12-24T11:00:00.000Z</updated>
@@ -577,6 +577,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=jKVnLZOQQxY 【LIVE on &lt;t:1797941239:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/jKVnLZOQQxY/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:1f3c7255-5d50-5067-a647-98baf880cfb0</id>
+    <title><![CDATA[🔴 LIVE | 【CHRISTMAS KARAOKE RELAY】2026クリスマス歌枠リレー | 💄]]></title>
+    <link href="https://youtu.be/Plm3VGKcgl4" rel="alternate" type="text/html"/>
+    <published>2026-12-19T18:01:03.000Z</published>
+    <updated>2026-12-24T14:40:00.000Z</updated>
+    <author>
+      <name>Elizabeth Rose Bloodflame Ch. hololive</name>
+      <uri>https://www.youtube.com/channel/UCW5uhrG1eCBYditmhL0Ykjw</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=Plm3VGKcgl4 【LIVE on &lt;t:1798123200:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Plm3VGKcgl4/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1263,20 +1277,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=gQYQgPJIFuY 【LIVE on &lt;t:1796565658:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/gQYQgPJIFuY/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:316367af-5fbe-5a9f-a34d-004d128837a4</id>
-    <title><![CDATA[【歌枠】お歌と新エンディング公開!!【ときのそら/ホロライブ】]]></title>
-    <link href="https://youtu.be/1BT_PX_UIoQ" rel="alternate" type="text/html"/>
-    <published>2026-12-06T14:39:55.000Z</published>
-    <updated>2026-12-06T13:57:55.000Z</updated>
-    <author>
-      <name>SoraCh. ときのそらチャンネル</name>
-      <uri>https://www.youtube.com/channel/UCp6993wxpyDPHUpavwDFqgg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=1BT_PX_UIoQ 【LIVE on &lt;t:1796565475:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/1BT_PX_UIoQ/maxresdefault.jpg"/>
   </entry>
 
   <entry>
