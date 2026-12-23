@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T20:56:31.053Z</updated>
+  <updated>2026-12-23T21:26:31.129Z</updated>
 
   <entry>
     <id>urn:uuid:225bbde3-e963-59ce-a71a-037418414f49</id>
@@ -17,6 +17,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=rGVsNBqIIXw 【LIVE on &lt;t:1798111200:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/rGVsNBqIIXw/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:df967068-3ae9-5840-bdaf-d6d9caf9dd9b</id>
+    <title><![CDATA[【ASMR】いつもより近くで過ごすクリスマス🎄初めての囁き雑談♡Whispering【#琉海垣りらら #りららだいびんぐ#ACHRORA】]]></title>
+    <link href="https://youtu.be/J7PIBreIOLU" rel="alternate" type="text/html"/>
+    <published>2026-12-23T15:14:51.000Z</published>
+    <updated>2026-12-24T15:00:00.000Z</updated>
+    <author>
+      <name>ACHRORA - mekPark</name>
+      <uri>https://www.youtube.com/channel/UChpRPsAeSZn5DistGacR3iA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=J7PIBreIOLU 【LIVE on &lt;t:1798124400:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/J7PIBreIOLU/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -143,6 +157,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=dF6gdgviYB4 【LIVE on &lt;t:1798112400:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/dF6gdgviYB4/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:683277b0-3447-56ab-b587-03a223b05239</id>
+    <title><![CDATA[【#ホロクリスマス歌枠リレー 】クリスマスの歌のやつ🎄【不知火フレア/ホロライブ】]]></title>
+    <link href="https://youtu.be/OYyQImCX_tY" rel="alternate" type="text/html"/>
+    <published>2026-12-23T07:50:12.000Z</published>
+    <updated>2026-12-24T15:00:00.000Z</updated>
+    <author>
+      <name>Flare Ch. 不知火フレア</name>
+      <uri>https://www.youtube.com/channel/UCvInZx9h3jC2JzsIzoOebWg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=OYyQImCX_tY 【LIVE on &lt;t:1798124400:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/OYyQImCX_tY/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -381,6 +409,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=0bSWgylTnQY 【LIVE on &lt;t:1798108800:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/0bSWgylTnQY/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:515e3795-bff1-53b0-bcbf-c1b995654fb4</id>
+    <title><![CDATA[【 #ホロクリスマス歌枠リレー  】聖夜!ソリヤ!トラヤ!【虎金妃笑虎】]]></title>
+    <link href="https://youtu.be/wi3NqgeoJps" rel="alternate" type="text/html"/>
+    <published>2026-12-22T12:23:44.000Z</published>
+    <updated>2026-12-24T15:20:00.000Z</updated>
+    <author>
+      <name>Niko Ch. 虎金妃笑虎 - FLOW GLOW</name>
+      <uri>https://www.youtube.com/channel/UCuI_opAVX6qbxZY-a-AxFuQ</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=wi3NqgeoJps 【LIVE on &lt;t:1798125600:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/wi3NqgeoJps/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1179,48 +1221,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=YSwo81slX7k 【LIVE on &lt;t:1796828429:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/YSwo81slX7k/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:a81ffef9-6cd2-5377-9d59-df7eb58f2cc0</id>
-    <title><![CDATA[深夜のチル歌枠【宙科そぴあ/ホロライブ/アソビ★まわり隊!】]]></title>
-    <link href="https://youtu.be/ZPknHAsm0js" rel="alternate" type="text/html"/>
-    <published>2026-12-08T15:18:03.000Z</published>
-    <updated>2026-12-08T14:02:22.000Z</updated>
-    <author>
-      <name>Sopia Ch. 宙科そぴあ ‐ アソビ★まわり隊!</name>
-      <uri>https://www.youtube.com/channel/UCROQtXcp2loQEmvpe5rhJzQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=ZPknHAsm0js 【LIVE on &lt;t:1796738542:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/ZPknHAsm0js/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:c79593f5-adc6-5dc2-b38f-bd3eff5f1e39</id>
-    <title><![CDATA[【歌枠】J-popいっぱい歌っちゃおう!!【 #UNIT_B / #宵凪ネオン】]]></title>
-    <link href="https://youtu.be/sDIfQnfG5pI" rel="alternate" type="text/html"/>
-    <published>2026-12-08T12:22:44.000Z</published>
-    <updated>2026-12-08T09:59:20.000Z</updated>
-    <author>
-      <name>UNIT B (Pre-Debut) - mekPark</name>
-      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=sDIfQnfG5pI 【LIVE on &lt;t:1796723960:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/sDIfQnfG5pI/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:614d5705-66e6-5c33-8683-474348743b06</id>
-    <title><![CDATA[【歌枠】たのしく歌っちゃおー!【轟はじめ/ホロライブReGLOSS】]]></title>
-    <link href="https://youtu.be/NFDXQhkLXhM" rel="alternate" type="text/html"/>
-    <published>2026-12-08T12:15:56.000Z</published>
-    <updated>2026-12-08T11:00:44.000Z</updated>
-    <author>
-      <name>Hajime Ch. 轟はじめ ‐ ReGLOSS</name>
-      <uri>https://www.youtube.com/channel/UC1iA6_NT4mtAcIII6ygrvCw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=NFDXQhkLXhM 【LIVE on &lt;t:1796727644:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/NFDXQhkLXhM/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -2383,20 +2383,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=C95nRnWsBo0 【LIVE on &lt;t:1771297228:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/C95nRnWsBo0/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:00ff9e04-b5fd-56b6-b3ff-8576cc677ded</id>
-    <title><![CDATA[【ASMR】ハッピーバレンタイン!【ホロライブ/ときのそら】]]></title>
-    <link href="https://youtu.be/hKXxOlDpa5E" rel="alternate" type="text/html"/>
-    <published>2026-02-14T17:07:58.000Z</published>
-    <updated>2026-02-14T15:16:39.000Z</updated>
-    <author>
-      <name>SoraCh. ときのそらチャンネル</name>
-      <uri>https://www.youtube.com/channel/UCp6993wxpyDPHUpavwDFqgg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=hKXxOlDpa5E 【LIVE on &lt;t:1771082199:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/hKXxOlDpa5E/maxresdefault.jpg"/>
   </entry>
 
   <entry>
