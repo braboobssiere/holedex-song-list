@@ -6,8 +6,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-24T12:13:50.000Z",
     "available_at": "2026-12-24T12:36:00.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 8427,
+    "status": "past",
     "channel": {
       "id": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "name": "Izuru Ch. 奏手イヅル",
@@ -35,6 +35,25 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/GkDmDWOfKfFkcVmG3-ECCRMeFR4bXlWBvuGO3xu3Ud68kVTWssXpn5q266BmtXvcHuzc5Ib2iFQ=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Josuiji Shinri"
+    }
+  },
+  {
+    "id": "w8KPaCpLWQc",
+    "title": "【 告知歌枠 】超嬉しい告知あり!乞うご期待!【虎金妃笑虎】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-24T12:02:07.000Z",
+    "available_at": "2026-12-25T09:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+      "name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
+      "org": "Hololive",
+      "suborg": "tcDEV_IS FLOW GLOW",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/YuUoz9D6C6cKCujiVYy_sWYYfLGPl52L4KKnq00SsKVzeBjAmN-NzHZFMx8niLhe_31qV5E9=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Koganei Niko"
     }
   },
   {
@@ -181,9 +200,9 @@
     "type": "stream",
     "topic_id": "asmr",
     "published_at": "2026-12-23T15:14:51.000Z",
-    "available_at": "2026-12-24T15:00:00.000Z",
+    "available_at": "2026-12-24T15:00:13.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UChpRPsAeSZn5DistGacR3iA",
       "name": "ACHRORA - mekPark",
@@ -434,9 +453,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-23T07:50:12.000Z",
-    "available_at": "2026-12-24T15:00:00.000Z",
-    "duration": 0,
-    "status": "upcoming",
+    "available_at": "2026-12-24T14:59:14.000Z",
+    "duration": 1271,
+    "status": "past",
     "channel": {
       "id": "UCvInZx9h3jC2JzsIzoOebWg",
       "name": "Flare Ch. 不知火フレア",
@@ -941,9 +960,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-22T12:23:44.000Z",
-    "available_at": "2026-12-24T15:20:00.000Z",
+    "available_at": "2026-12-24T15:19:45.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "name": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
@@ -1269,25 +1288,6 @@
     }
   },
   {
-    "id": "C2Nz6zg1KlE",
-    "title": "【UNARCHIVED KARAOKE】IM NOT DRUNK, YOU ARE",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-20T00:13:14.000Z",
-    "available_at": "2026-12-20T00:17:14.000Z",
-    "duration": 0,
-    "status": "missing",
-    "channel": {
-      "id": "UCvN5h1ShZtc7nly3pezRayg",
-      "name": "Cecilia Immergreen Ch. hololive",
-      "org": "Hololive",
-      "suborg": "jaEnglish -Justice-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/sSuJylnDA4Si69bKWVzwUhrOhgIkBCzGE6DHgDyHCJux8TKi7WU8GyKaKZHEN0a3QG7s2yJ399g=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Cecilia Immergreen"
-    }
-  },
-  {
     "id": "jKVnLZOQQxY",
     "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
     "type": "stream",
@@ -1313,8 +1313,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-19T18:01:03.000Z",
     "available_at": "2026-12-24T14:38:18.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 1339,
+    "status": "past",
     "channel": {
       "id": "UCW5uhrG1eCBYditmhL0Ykjw",
       "name": "Elizabeth Rose Bloodflame Ch. hololive",
