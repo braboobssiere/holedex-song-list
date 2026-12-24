@@ -567,9 +567,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-23T06:18:48.000Z",
-    "available_at": "2026-12-24T13:40:00.000Z",
+    "available_at": "2026-12-24T13:40:14.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
       "name": "Pavolia Reine Ch. hololive",
@@ -578,6 +578,28 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/gV1Zr_UQCBsmfyqaJhgj46qud_7HkvdqDNobqz-GSY7cQ4GNSltNxAyc1Y1-9HXXvSoORbzc=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Pavolia Reine"
+    }
+  },
+  {
+    "id": "Q4ylzL2e0D4",
+    "title": "【歌枠】クリスマスイブに、歌とお知らせのプレゼント✨🎁🎄【#あくろらクリスマス歌枠リレー】#ACHRORA",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-23T06:17:08.000Z",
+    "available_at": "2026-12-24T12:00:07.000Z",
+    "duration": 0,
+    "status": "live",
+    "live_tl_count": {
+      "en": 112
+    },
+    "channel": {
+      "id": "UChpRPsAeSZn5DistGacR3iA",
+      "name": "ACHRORA - mekPark",
+      "org": "Hololive",
+      "suborg": "v_mekPark",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "ACHRORA"
     }
   },
   {
@@ -663,8 +685,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-23T00:19:03.000Z",
     "available_at": "2026-12-24T13:20:17.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 1231,
+    "status": "past",
     "channel": {
       "id": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "name": "Watame Ch. 角巻わため",
@@ -1301,25 +1323,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/1aoKeoCGzuD7XK2U8nUIHfpynIOLecHxF7Adh09XshlrL9kne2uKGOllFcoA2iXBVVe51_V6E48=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Elizabeth Rose Bloodflame"
-    }
-  },
-  {
-    "id": "19hr8tS1n70",
-    "title": "【 歌枠】P C見ながら深夜のろぼめろでぃで夜更かししちゃお【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-19T17:40:00.000Z",
-    "available_at": "2026-12-19T16:32:53.000Z",
-    "duration": 3634,
-    "status": "past",
-    "channel": {
-      "id": "UCDqI2jOz0weumE8s7paEk6g",
-      "name": "Roboco Ch. - ロボ子",
-      "org": "Hololive",
-      "suborg": "0w0th Generation",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/H8pRHxQm4-FjRl9XUFn9UQbJhVcj5PIvwDW6o7ZlBTRj2bgVP5xonQEl36H-O6NHaWmbP1zaxg=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Robocosan"
     }
   },
   {
