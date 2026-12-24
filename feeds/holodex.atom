@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-24T16:56:41.566Z</updated>
+  <updated>2026-12-24T17:26:28.687Z</updated>
 
   <entry>
     <id>urn:uuid:0807e22e-7d63-58cc-b9db-aa73f74f13cb</id>
@@ -552,6 +552,20 @@
   </entry>
 
   <entry>
+    <id>urn:uuid:1fff529d-6f5d-57e5-a71b-9d8f1d973a8d</id>
+    <title><![CDATA[【歌枠】家庭教師ヒットマンREBORN!曲限定歌枠♬【ホロライブ/夏色まつり】]]></title>
+    <link href="https://youtu.be/FEIO3P2z7bQ" rel="alternate" type="text/html"/>
+    <published>2026-12-22T13:15:22.000Z</published>
+    <updated>2026-12-22T12:00:21.000Z</updated>
+    <author>
+      <name>Matsuri Channel 夏色まつり</name>
+      <uri>https://www.youtube.com/channel/UCQ0UDLQCjY0rmuxCDE38FGg</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=FEIO3P2z7bQ 【LIVE on &lt;t:1797940821:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/FEIO3P2z7bQ/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
     <id>urn:uuid:cc891588-896c-5f83-94ce-8d8ece324b41</id>
     <title><![CDATA[≪#ホロクリスマス歌枠リレー≫ XMAS KARAOKE RELAY!!]]></title>
     <link href="https://youtu.be/0bSWgylTnQY" rel="alternate" type="text/html"/>
@@ -703,20 +717,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=DNDFPczkqT4 【LIVE on &lt;t:1797861649:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/DNDFPczkqT4/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:1fff529d-6f5d-57e5-a71b-9d8f1d973a8d</id>
-    <title><![CDATA[【歌枠】家庭教師ヒットマンREBORN!曲限定歌枠♬【ホロライブ/夏色まつり】]]></title>
-    <link href="https://youtu.be/FEIO3P2z7bQ" rel="alternate" type="text/html"/>
-    <published>2026-12-21T14:05:59.000Z</published>
-    <updated>2026-12-22T12:00:21.000Z</updated>
-    <author>
-      <name>Matsuri Channel 夏色まつり</name>
-      <uri>https://www.youtube.com/channel/UCQ0UDLQCjY0rmuxCDE38FGg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=FEIO3P2z7bQ 【LIVE on &lt;t:1797940821:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/FEIO3P2z7bQ/maxresdefault.jpg"/>
   </entry>
 
   <entry>
