@@ -1,5 +1,26 @@
 [
   {
+    "id": "FP1UdnS7G1o",
+    "title": "Santa Baby",
+    "type": "stream",
+    "topic_id": "Original_Song",
+    "published_at": "2026-12-24T10:03:58.000Z",
+    "available_at": "2026-12-24T10:03:58.000Z",
+    "duration": 215,
+    "status": "past",
+    "songcount": 1,
+    "original_channel_id": "UCxWHmtBIjGKRp5mFgK8zH2A",
+    "channel": {
+      "id": "UCOyYb1c43VlX9rc_lT6NKQw",
+      "name": "Ayunda Risu Ch. hololive",
+      "org": "Hololive",
+      "suborg": "kaIndonesia 1st Gen (AREA 15)",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/8dYniYG0Fm49TBxwOW39wDzM25P3aAU7r-wecNaOz5a3I1t8dsYbS5OPZXFeHYQpmVRrY9KrSg=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Ayunda Risu"
+    }
+  },
+  {
     "id": "mJBrQVh7dwE",
     "title": "【UNARCHIVED】IT'S CHRISTMAS EVE!!",
     "type": "stream",
@@ -44,8 +65,8 @@
     "topic_id": "Anniversary",
     "published_at": "2026-12-23T19:00:02.000Z",
     "available_at": "2026-12-24T09:00:12.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 3931,
+    "status": "past",
     "channel": {
       "id": "UCANDOlYTJT7N5jlRC3zfzVA",
       "name": "Roberu Ch. 夕刻ロベル",
@@ -390,9 +411,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-23T07:21:04.000Z",
-    "available_at": "2026-12-24T10:20:00.000Z",
+    "available_at": "2026-12-24T10:19:30.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "name": "Ninomae Ina'nis Ch. hololive",
@@ -410,8 +431,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-23T07:09:00.000Z",
     "available_at": "2026-12-24T09:39:14.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 1242,
+    "status": "past",
     "channel": {
       "id": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "name": "Tsuzuri Ch. 鈴鳴つづり ‐ アソビ★まわり隊!",
@@ -976,9 +997,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-21T16:44:34.000Z",
-    "available_at": "2026-12-24T10:00:00.000Z",
-    "duration": 0,
-    "status": "upcoming",
+    "available_at": "2026-12-24T10:00:18.000Z",
+    "duration": 1202,
+    "status": "past",
     "channel": {
       "id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "name": "Su Ch. 水宮枢 - FLOW GLOW",
@@ -2280,27 +2301,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/tRZGMhn8vSvYE0_15SjaE_3dTH5JTZzjdnb5gs1StecT1tKn1gQ2tVkRfi_n42Q5fYz13ewdayo=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "AZKi"
-    }
-  },
-  {
-    "id": "YSwo81slX7k",
-    "title": "Full Bloom",
-    "type": "stream",
-    "topic_id": "Original_Song",
-    "published_at": "2026-12-09T15:00:29.000Z",
-    "available_at": "2026-12-09T15:00:29.000Z",
-    "duration": 254,
-    "status": "past",
-    "songcount": 1,
-    "original_channel_id": "UCdxOqA9jmSBN9VidinCL54Q",
-    "channel": {
-      "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-      "name": "Hakos Baelz Ch. hololive",
-      "org": "Hololive",
-      "suborg": "ibEnglish -Promise-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/sFBVGkudEnu_MCH23nJdS2oTnOzd9M7e6Mgki5JBhbj4PnjWGgG2hNmW2Vozw5rr8-K0s-DpaPs=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Hakos Baelz"
     }
   },
   {
