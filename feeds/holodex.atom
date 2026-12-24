@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-24T02:26:36.149Z</updated>
+  <updated>2026-12-24T02:56:28.966Z</updated>
 
   <entry>
     <id>urn:uuid:9493bb1f-dd4c-5fe4-a71f-cd2beb8edab2</id>
@@ -385,7 +385,7 @@
 
   <entry>
     <id>urn:uuid:7838fd76-ba20-57e2-a42d-a93acfb1abdf</id>
-    <title><![CDATA[【#ホロクリスマス歌枠リレー】そぴサンタから歌のプレゼントですっ!!【宙科そぴあ/ホロライブ/アソビ★まわり隊!】]]></title>
+    <title><![CDATA[【#ホロクリスマス歌枠リレー】そぴらぶっ!〜天才宇宙飛行士と恋しませんか?〜【宙科そぴあ/ホロライブ/アソビ★まわり隊!】]]></title>
     <link href="https://youtu.be/uvDbq6opDdA" rel="alternate" type="text/html"/>
     <published>2026-12-22T15:54:17.000Z</published>
     <updated>2026-12-24T08:00:00.000Z</updated>
@@ -451,6 +451,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=0bSWgylTnQY 【LIVE on &lt;t:1798108800:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/0bSWgylTnQY/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:acf4bd30-0597-5407-afb6-427c6462b946</id>
+    <title><![CDATA[【歌枠】🌟オタクギャルのボカロ歌枠🌟【 #UNIT_B / #宵凪ネオン】]]></title>
+    <link href="https://youtu.be/-i0iL-x0Xug" rel="alternate" type="text/html"/>
+    <published>2026-12-22T12:59:26.000Z</published>
+    <updated>2026-12-24T04:00:00.000Z</updated>
+    <author>
+      <name>UNIT B (Pre-Debut) - mekPark</name>
+      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=-i0iL-x0Xug 【LIVE on &lt;t:1798084800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/-i0iL-x0Xug/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -1095,20 +1109,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=nUZnaaIyZHI 【LIVE on &lt;t:1797066007:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/nUZnaaIyZHI/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:b55d4482-1a9c-5c5d-93fa-ff7a6705bddd</id>
-    <title><![CDATA[あさうた]]></title>
-    <link href="https://youtu.be/fHiiR0tStnM" rel="alternate" type="text/html"/>
-    <published>2026-12-12T00:42:33.000Z</published>
-    <updated>2026-12-11T23:12:14.000Z</updated>
-    <author>
-      <name>Matsuri Channel 夏色まつり</name>
-      <uri>https://www.youtube.com/channel/UCQ0UDLQCjY0rmuxCDE38FGg</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=fHiiR0tStnM 【LIVE on &lt;t:1797030734:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/fHiiR0tStnM/maxresdefault.jpg"/>
   </entry>
 
   <entry>
