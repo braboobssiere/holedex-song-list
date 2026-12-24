@@ -1,5 +1,24 @@
 [
   {
+    "id": "a0ERhF40KPc",
+    "title": "Happy Holiday Everyone!【 iofi / hololive】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-24T14:32:55.000Z",
+    "available_at": "2026-12-24T16:02:04.000Z",
+    "duration": 0,
+    "status": "live",
+    "channel": {
+      "id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+      "name": "Airani Iofifteen Channel hololive",
+      "org": "Hololive",
+      "suborg": "kaIndonesia 1st Gen (AREA 15)",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/ghhBoD-8O908tlUkF45A49D5jbEOkzYR7dgxweO-sOdtlOvE21BLtVSpn6w4sapj4YEtAVoc=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Airani Iofifteen"
+    }
+  },
+  {
     "id": "dwbM5Pif45U",
     "title": "弾き語り歌配信をするおのこ【#奏手イヅル】",
     "type": "stream",
@@ -1268,26 +1287,6 @@
     }
   },
   {
-    "id": "g1TUHdh-ov0",
-    "title": "【 縦型歌枠 】777,777万人耐久!!【 #綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-20T07:39:35.000Z",
-    "available_at": "2026-12-20T02:13:45.000Z",
-    "duration": 18451,
-    "status": "past",
-    "songcount": 24,
-    "channel": {
-      "id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
-      "org": "Hololive",
-      "suborg": "tcDEV_IS FLOW GLOW",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/GoNhfGdAjTpVy0Ej1lHd1Sg42DZgyfwMD-E0Kt2QcjWV9RrKVEO9cxPFqOmxjGvB_pUAPugOSg=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Kikirara Vivi"
-    }
-  },
-  {
     "id": "jKVnLZOQQxY",
     "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
     "type": "stream",
@@ -1295,7 +1294,7 @@
     "published_at": "2026-12-19T23:31:58.000Z",
     "available_at": "2026-12-22T12:07:19.000Z",
     "duration": 6924,
-    "status": "past",
+    "status": "missing",
     "channel": {
       "id": "UCW5uhrG1eCBYditmhL0Ykjw",
       "name": "Elizabeth Rose Bloodflame Ch. hololive",
