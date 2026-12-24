@@ -6,8 +6,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-24T14:32:55.000Z",
     "available_at": "2026-12-24T16:02:04.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 7567,
+    "status": "past",
     "channel": {
       "id": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "name": "Airani Iofifteen Channel hololive",
@@ -220,8 +220,8 @@
     "topic_id": "asmr",
     "published_at": "2026-12-23T15:14:51.000Z",
     "available_at": "2026-12-24T15:00:13.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 11080,
+    "status": "past",
     "channel": {
       "id": "UChpRPsAeSZn5DistGacR3iA",
       "name": "ACHRORA - mekPark",
@@ -578,6 +578,25 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/XRCP2PC-lvvielp04Eq8KyBzgd3_bFc_DNfptN5s-ftd1v6SadGuMChY6Jm3elaqaK7xwE1B=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Kobo Kanaeru"
+    }
+  },
+  {
+    "id": "h1egCu2Zq4M",
+    "title": "【#メリクリホロパーティ2026】今年もホロメンとクリスマス3Dパーティ開催!!!【ホロライブ/白上フブキ】",
+    "type": "stream",
+    "topic_id": "3D_Stream",
+    "published_at": "2026-12-23T06:41:20.000Z",
+    "available_at": "2026-12-25T12:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "name": "フブキCh。白上フブキ",
+      "org": "Hololive",
+      "suborg": "c 1st Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/ytc/AIdro_mGXEeXXCCPh-sl2jKYbYpLBuCsjEGDgJaL5RQziYhyugQ=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Shirakami Fubuki"
     }
   },
   {
@@ -5387,24 +5406,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/ytc/AIdro_kLDBK5ksSvk5-XJ6S8e0kWfjy7mVl3jyUkgDeMQ7rlCpU=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Hoshimachi Suisei"
-    }
-  },
-  {
-    "id": "7aVqlr6P4so",
-    "title": "もぐもぐりりなでなつまつり【#りりなで夏祭り】",
-    "type": "stream",
-    "topic_id": "3D_Stream",
-    "published_at": "2026-08-30T10:00:06.000Z",
-    "available_at": "2026-08-30T10:00:06.000Z",
-    "duration": 1320,
-    "status": "past",
-    "channel": {
-      "id": "UC10wVt6hoQiwySRhz7RdOUA",
-      "name": "hololive ReGLOSS",
-      "org": "Hololive",
-      "suborg": "0fOfficial",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/VSEPzRMRZy7FNnZmFujYmVgG24tdNxaLYxfbnQT998wkxBBKm-1VAOq-rbsNZJ-hghM4Ov3FyQ=s800-c-k-c0x00ffffff-no-rj"
     }
   },
   {
