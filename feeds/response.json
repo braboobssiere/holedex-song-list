@@ -25,8 +25,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-24T01:27:42.000Z",
     "available_at": "2026-12-24T07:39:34.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 1229,
+    "status": "past",
     "channel": {
       "id": "UCK9V2B22uJYu3N7eR_BT9QA",
       "name": "Polka Ch. 尾丸ポルカ",
@@ -295,9 +295,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-23T08:19:20.000Z",
-    "available_at": "2026-12-24T08:20:00.000Z",
+    "available_at": "2026-12-24T08:20:51.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "name": "Iroha ch. 風真いろは - holoX -",
@@ -367,7 +367,7 @@
   },
   {
     "id": "11n_yeYcL60",
-    "title": "【#ホロクリスマス歌枠リレー】OHOHOHO CAROLS BELLS COOKIES!!!!",
+    "title": "【#ホロクリスマス歌枠リレー】OHOHOHO CAROLS BELLS COOKIES!!!! (unarchived)",
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-23T07:21:04.000Z",
@@ -637,9 +637,12 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-22T15:54:17.000Z",
-    "available_at": "2026-12-24T08:00:00.000Z",
-    "duration": 0,
-    "status": "upcoming",
+    "available_at": "2026-12-24T07:59:49.000Z",
+    "duration": 1210,
+    "status": "past",
+    "live_tl_count": {
+      "en": 11
+    },
     "channel": {
       "id": "UCROQtXcp2loQEmvpe5rhJzQ",
       "name": "Sopia Ch. 宙科そぴあ ‐ アソビ★まわり隊!",
@@ -711,6 +714,25 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/XJYar8ZAQ59ce0nFlf-Dl6V16Dwznu5xfh3XnMW_JE-nCVLHLiRTS-x1gB_eR4_CJY3KDfKxsVo=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Tsunomaki Watame"
+    }
+  },
+  {
+    "id": "qkUr0B8rvos",
+    "title": "【UNARCHIVED HOLIDAY KARAOKE】A very pebble christmas",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-22T15:00:35.000Z",
+    "available_at": "2026-12-25T02:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "name": "Koseki Bijou Ch. hololive",
+      "org": "Hololive",
+      "suborg": "ihEnglish -Advent-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/Wk5Mbh-5z_dbHTp7Hyz7OSd70Cz4GknlZOqiI2J_sIsnbm_YjWN2vb39XyrXBYj-uiMsOi-95w=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Koseki Bijou"
     }
   },
   {
@@ -1371,25 +1393,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/4eNoZ3izogRHDyK8Bsoaz8rQwOGqCn6oumnmOr9GJ5RW4aD_lD03FSAnm7XNdmDFbuqM9mje=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Isaki Riona"
-    }
-  },
-  {
-    "id": "09cSB6oBCjM",
-    "title": "【耐久】高評価5000なるまで告知できません歌枠!!!!!【 #UNIT_B / #清澄ライラ】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-17T11:39:55.000Z",
-    "available_at": "2026-12-17T08:32:20.000Z",
-    "duration": 10654,
-    "status": "past",
-    "channel": {
-      "id": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "name": "UNIT B (Pre-Debut) - mekPark",
-      "org": "Hololive",
-      "suborg": "v_mekPark",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/F891KmsWcmA-_LLQJuh0lQXn-gSf1CXnOgzvyoNYdm07e0BqldmGwX1RQe9Rpg3WavqKEMAREw=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "UNIT B [Pre-Debut]"
     }
   },
   {
