@@ -1,5 +1,24 @@
 [
   {
+    "id": "2XPSqD1xvGg",
+    "title": "OCTAVIO'S GRAND KARAOKE REBROADCAST D-FINALE【UNARCHIVED】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-25T02:39:51.000Z",
+    "available_at": "2026-12-25T13:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
+      "name": "Octavio Ch. HOLOSTARS-EN",
+      "org": "Hololive",
+      "suborg": "oeHOLOSTARS English -ARMIS-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/ClHHOz-dZWdpgj2NuXdKjE8jdHnpkaKWENIUJboPQtIYClq47xlwD4Eh_GYH-dLSFz5QKEhe0zg=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Octavio"
+    }
+  },
+  {
     "id": "a0ERhF40KPc",
     "title": "Happy Holiday Everyone!【 iofi / hololive】",
     "type": "stream",
@@ -240,7 +259,7 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-23T15:10:13.000Z",
-    "available_at": "2026-12-25T03:00:00.000Z",
+    "available_at": "2026-12-25T03:30:00.000Z",
     "duration": 0,
     "status": "upcoming",
     "channel": {
@@ -781,9 +800,9 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-22T22:27:34.000Z",
-    "available_at": "2026-12-25T03:00:00.000Z",
+    "available_at": "2026-12-25T02:35:17.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "name": "Octavio Ch. HOLOSTARS-EN",
@@ -801,10 +820,10 @@
     "topic_id": "singing",
     "published_at": "2026-12-22T22:25:56.000Z",
     "available_at": "2026-12-24T14:45:30.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 42433,
+    "status": "past",
     "live_tl_count": {
-      "en": 137
+      "en": 172
     },
     "channel": {
       "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
@@ -1234,26 +1253,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "ACHRORA"
-    }
-  },
-  {
-    "id": "LOw6nhVHTjk",
-    "title": "家庭教師ヒットマンリボーンの曲を歌う!! / アステル【歌枠 / karaoke】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-21T13:20:01.000Z",
-    "available_at": "2026-12-21T11:36:51.000Z",
-    "duration": 5723,
-    "status": "past",
-    "songcount": 18,
-    "channel": {
-      "id": "UCNVEsYbiZjH5QLmGeSgTSzg",
-      "name": "astel ch.アステル",
-      "org": "Hololive",
-      "suborg": "mcHOLOSTARS 2nd Gen (SunTempo)",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/dY6WTtYvc9ocqLWnyTXaGBiZSa_uIYEU7FEqGF8u3Ivbu3d3YBj2NJfls6dn_EvkvIAlr2ztfA=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Astel Leda"
     }
   },
   {
