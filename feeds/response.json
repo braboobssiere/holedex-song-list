@@ -1,13 +1,32 @@
 [
   {
+    "id": "u4Y1Uq0ytHY",
+    "title": "【歌枠/KARAOKE】まだまだクリスマスだ~~~!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-25T14:43:00.000Z",
+    "available_at": "2026-12-25T14:52:45.000Z",
+    "duration": 0,
+    "status": "live",
+    "channel": {
+      "id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+      "name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+      "org": "Hololive",
+      "suborg": "tcDEV_IS FLOW GLOW",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/Stp3Ku6cyXyfOfhe-_QQQItPbBTKSUDm0ySR-VsbzbMxqJtGoyrIlI-O_rjqFB0F391WMBFA7A=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Rindo Chihaya"
+    }
+  },
+  {
     "id": "nV0UCUyUQxU",
     "title": "【歌枠】めりーくりすまああああああああああああああああああああああああ🎤【風真いろは/ホロライブ】",
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-25T12:27:51.000Z",
     "available_at": "2026-12-25T13:00:24.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 6441,
+    "status": "past",
     "channel": {
       "id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "name": "Iroha ch. 風真いろは - holoX -",
@@ -103,6 +122,7 @@
     "available_at": "2026-12-25T09:30:07.000Z",
     "duration": 180,
     "status": "past",
+    "songcount": 1,
     "channel": {
       "id": "UC10wVt6hoQiwySRhz7RdOUA",
       "name": "hololive ReGLOSS",
@@ -510,6 +530,7 @@
     "available_at": "2026-12-23T10:00:10.000Z",
     "duration": 185,
     "status": "past",
+    "songcount": 1,
     "channel": {
       "id": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "name": "Watame Ch. 角巻わため",
@@ -952,25 +973,6 @@
     "published_at": "2026-12-22T22:24:27.000Z",
     "available_at": "2026-12-24T02:08:35.000Z",
     "duration": 45333,
-    "status": "past",
-    "channel": {
-      "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
-      "name": "Octavio Ch. HOLOSTARS-EN",
-      "org": "Hololive",
-      "suborg": "oeHOLOSTARS English -ARMIS-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/ClHHOz-dZWdpgj2NuXdKjE8jdHnpkaKWENIUJboPQtIYClq47xlwD4Eh_GYH-dLSFz5QKEhe0zg=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Octavio"
-    }
-  },
-  {
-    "id": "WEwKS7_ttKk",
-    "title": "OCTAVIO'S GRAND KARAOKE REBROADCAST D-1【UNARCHIVED】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-22T22:23:00.000Z",
-    "available_at": "2026-12-23T15:04:15.000Z",
-    "duration": 39769,
     "status": "past",
     "channel": {
       "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
