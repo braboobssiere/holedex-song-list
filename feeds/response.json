@@ -122,8 +122,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-24T06:17:42.000Z",
     "available_at": "2026-12-24T22:02:49.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 8150,
+    "status": "past",
     "channel": {
       "id": "UCDHABijvPBnJm7F-KlNME3w",
       "name": "Gigi Murin Ch. hololive",
@@ -404,6 +404,7 @@
     "available_at": "2026-12-24T16:00:46.000Z",
     "duration": 1242,
     "status": "past",
+    "songcount": 5,
     "channel": {
       "id": "UCdXAk5MpyLD8594lm_OvtGQ",
       "name": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
@@ -523,7 +524,7 @@
     "available_at": "2026-12-24T15:40:14.000Z",
     "duration": 1213,
     "status": "past",
-    "songcount": 2,
+    "songcount": 4,
     "channel": {
       "id": "UC1iA6_NT4mtAcIII6ygrvCw",
       "name": "Hajime Ch. 轟はじめ ‐ ReGLOSS",
@@ -803,7 +804,7 @@
     "duration": 0,
     "status": "live",
     "live_tl_count": {
-      "en": 11
+      "en": 42
     },
     "channel": {
       "id": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
