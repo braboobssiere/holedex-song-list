@@ -1,5 +1,24 @@
 [
   {
+    "id": "CduqUDH-Hks",
+    "title": "【UNARCHIVED KARAOKE】MERRY HAKKMAS MY HAKKITO 🥺🫶✨  LET'S CELEBRATE THE HOLIDAYS AND SING A LOT 🐦‍⬛🎄✨",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-26T15:55:46.000Z",
+    "available_at": "2026-12-27T02:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "name": "Banzoin Hakka Ch. HOLOSTARS-EN",
+      "org": "Hololive",
+      "suborg": "ocHOLOSTARS English -TEMPUS- Vanguard",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/nC2GAWdVE3d-zpIcTLf0Tj4kve2VQ-12GqKB237p9aqT69TGKcRldFTnKT4MR8B4OjZFIYU_=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Banzoin Hakka"
+    }
+  },
+  {
     "id": "CHsp7NSC5e8",
     "title": "REBROADCAST ☃️ Happy Holidays! Singing Christmas/Seasonal Songs~! 💙 | 3D Unarchived Karaoke in RAKU",
     "type": "stream",
@@ -7,7 +26,7 @@
     "published_at": "2026-12-26T13:02:19.000Z",
     "available_at": "2026-12-26T14:01:43.000Z",
     "duration": 0,
-    "status": "live",
+    "status": "missing",
     "channel": {
       "id": "UCyxtGMdWlURZ30WSnEjDOQw",
       "name": "Regis Altare Ch. HOLOSTARS-EN",
@@ -352,6 +371,46 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/ghhBoD-8O908tlUkF45A49D5jbEOkzYR7dgxweO-sOdtlOvE21BLtVSpn6w4sapj4YEtAVoc=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Airani Iofifteen"
+    }
+  },
+  {
+    "id": "nifz9WhmamE",
+    "title": "【#ホロクリスマス歌枠リレー】karaoke wawa is real!! HO HO HO",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-24T12:41:37.000Z",
+    "available_at": "2026-12-24T12:20:58.000Z",
+    "duration": 1119,
+    "status": "past",
+    "songcount": 4,
+    "channel": {
+      "id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+      "name": "Takanashi Kiara Ch. hololive",
+      "org": "Hololive",
+      "suborg": "h English -Myth-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/vnzn_RiKneABPPnp1-0SO4IAZQRXqVsL5RNDQYGR9GhT-Flm47vM4UJeyGfn4U_gteKqJMBwNA=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Takanashi Kiara"
+    }
+  },
+  {
+    "id": "9_SG-4u8Tzo",
+    "title": "【#ホロクリスマス歌枠リレー】メリークリスマスイブ~🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-24T12:22:58.000Z",
+    "available_at": "2026-12-24T12:00:12.000Z",
+    "duration": 1198,
+    "status": "past",
+    "songcount": 4,
+    "channel": {
+      "id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+      "name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
+      "org": "Hololive",
+      "suborg": "tcDEV_IS FLOW GLOW",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/GoNhfGdAjTpVy0Ej1lHd1Sg42DZgyfwMD-E0Kt2QcjWV9RrKVEO9cxPFqOmxjGvB_pUAPugOSg=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Kikirara Vivi"
     }
   },
   {
@@ -813,25 +872,6 @@
     }
   },
   {
-    "id": "-i0iL-x0Xug",
-    "title": "【歌枠】🌟オタクギャルのボカロ歌枠🌟【 #UNIT_B / #宵凪ネオン】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-24T06:10:47.000Z",
-    "available_at": "2026-12-24T03:58:59.000Z",
-    "duration": 6471,
-    "status": "past",
-    "channel": {
-      "id": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "name": "UNIT B (Pre-Debut) - mekPark",
-      "org": "Hololive",
-      "suborg": "v_mekPark",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/F891KmsWcmA-_LLQJuh0lQXn-gSf1CXnOgzvyoNYdm07e0BqldmGwX1RQe9Rpg3WavqKEMAREw=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "UNIT B [Pre-Debut]"
-    }
-  },
-  {
     "id": "J7PIBreIOLU",
     "title": "【ASMR】いつもより近くで過ごすクリスマス🎄初めての囁き雑談♡Whispering【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
     "type": "stream",
@@ -990,26 +1030,6 @@
     }
   },
   {
-    "id": "9_SG-4u8Tzo",
-    "title": "【#ホロクリスマス歌枠リレー】メリークリスマスイブ~🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-23T07:34:56.000Z",
-    "available_at": "2026-12-24T12:00:12.000Z",
-    "duration": 1192,
-    "status": "past",
-    "songcount": 4,
-    "channel": {
-      "id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "name": "Vivi Ch. 綺々羅々ヴィヴィ - FLOW GLOW",
-      "org": "Hololive",
-      "suborg": "tcDEV_IS FLOW GLOW",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/GoNhfGdAjTpVy0Ej1lHd1Sg42DZgyfwMD-E0Kt2QcjWV9RrKVEO9cxPFqOmxjGvB_pUAPugOSg=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Kikirara Vivi"
-    }
-  },
-  {
     "id": "r30u_G17rUY",
     "title": "【#ホロクリスマス歌枠リレー】クリスマスは今年もやってくる∼!【轟はじめ】",
     "type": "stream",
@@ -1127,26 +1147,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "ACHRORA"
-    }
-  },
-  {
-    "id": "nifz9WhmamE",
-    "title": "【#ホロクリスマス歌枠リレー】karaoke wawa is real!! HO HO HO",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-23T06:05:49.000Z",
-    "available_at": "2026-12-24T12:20:58.000Z",
-    "duration": 1121,
-    "status": "past",
-    "songcount": 4,
-    "channel": {
-      "id": "UCHsx4Hqa-1ORjQTh9TYDhww",
-      "name": "Takanashi Kiara Ch. hololive",
-      "org": "Hololive",
-      "suborg": "h English -Myth-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/vnzn_RiKneABPPnp1-0SO4IAZQRXqVsL5RNDQYGR9GhT-Flm47vM4UJeyGfn4U_gteKqJMBwNA=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Takanashi Kiara"
     }
   },
   {
