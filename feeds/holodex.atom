@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-26T11:56:31.078Z</updated>
+  <updated>2026-12-26T12:26:29.239Z</updated>
 
   <entry>
     <id>urn:uuid:d16de213-a07f-5602-a4bb-5af540a63865</id>
@@ -202,6 +202,34 @@
   </entry>
 
   <entry>
+    <id>urn:uuid:9493bb1f-dd4c-5fe4-a71f-cd2beb8edab2</id>
+    <title><![CDATA[【歌枠】#ホロクリスマス歌枠リレー ハッピーホリデー✨️歌います!【尾丸ポルカ/ホロライブ】]]></title>
+    <link href="https://youtu.be/zbfNNc9uP44" rel="alternate" type="text/html"/>
+    <published>2026-12-24T08:02:23.000Z</published>
+    <updated>2026-12-24T07:39:34.000Z</updated>
+    <author>
+      <name>Polka Ch. 尾丸ポルカ</name>
+      <uri>https://www.youtube.com/channel/UCK9V2B22uJYu3N7eR_BT9QA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=zbfNNc9uP44 【LIVE on &lt;t:1798097974:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/zbfNNc9uP44/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:520b78d2-6ac8-5f40-8c46-ca6d97783455</id>
+    <title><![CDATA[【#ホロクリスマス歌枠リレー 】めり~くりすま~~~すだ~~~ぞ🎄✨【ホロライブ/ ロボ子さん 】]]></title>
+    <link href="https://youtu.be/8lMFKsrNBqU" rel="alternate" type="text/html"/>
+    <published>2026-12-24T07:43:03.000Z</published>
+    <updated>2026-12-24T07:20:14.000Z</updated>
+    <author>
+      <name>Roboco Ch. - ロボ子</name>
+      <uri>https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=8lMFKsrNBqU 【LIVE on &lt;t:1798096814:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/8lMFKsrNBqU/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
     <id>urn:uuid:a6109ecb-b1fa-5da1-9254-15a6577ce826</id>
     <title><![CDATA[【#ホロクリスマス歌枠リレー】めりーくりすます!🎄【ホロライブ/さくらみこ】]]></title>
     <link href="https://youtu.be/ScuH1AXGn88" rel="alternate" type="text/html"/>
@@ -258,20 +286,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:9493bb1f-dd4c-5fe4-a71f-cd2beb8edab2</id>
-    <title><![CDATA[【歌枠】#ホロクリスマス歌枠リレー ハッピーホリデー✨️歌います!【尾丸ポルカ/ホロライブ】]]></title>
-    <link href="https://youtu.be/zbfNNc9uP44" rel="alternate" type="text/html"/>
-    <published>2026-12-24T01:27:42.000Z</published>
-    <updated>2026-12-24T07:39:34.000Z</updated>
-    <author>
-      <name>Polka Ch. 尾丸ポルカ</name>
-      <uri>https://www.youtube.com/channel/UCK9V2B22uJYu3N7eR_BT9QA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=zbfNNc9uP44 【LIVE on &lt;t:1798097974:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/zbfNNc9uP44/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:225bbde3-e963-59ce-a71a-037418414f49</id>
     <title><![CDATA[【 #ホロクリスマス歌枠リレー 】だいすきな歌枠リレー!クリスマスを楽しもう~!🎄✨【博衣こより/ホロライブ】]]></title>
     <link href="https://youtu.be/rGVsNBqIIXw" rel="alternate" type="text/html"/>
@@ -325,20 +339,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=P1mfvW3qnEA 【LIVE on &lt;t:1798117242:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/P1mfvW3qnEA/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:520b78d2-6ac8-5f40-8c46-ca6d97783455</id>
-    <title><![CDATA[【#ホロクリスマス歌枠リレー 】めり~くりすま~~~すだ~~~ぞ🎄✨【ホロライブ/ ロボ子さん 】]]></title>
-    <link href="https://youtu.be/8lMFKsrNBqU" rel="alternate" type="text/html"/>
-    <published>2026-12-23T13:42:02.000Z</published>
-    <updated>2026-12-24T07:20:14.000Z</updated>
-    <author>
-      <name>Roboco Ch. - ロボ子</name>
-      <uri>https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=8lMFKsrNBqU 【LIVE on &lt;t:1798096814:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/8lMFKsrNBqU/maxresdefault.jpg"/>
   </entry>
 
   <entry>
