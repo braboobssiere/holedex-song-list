@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-26T16:26:31.835Z</updated>
+  <updated>2026-12-26T16:56:48.901Z</updated>
 
   <entry>
     <id>urn:uuid:d16de213-a07f-5602-a4bb-5af540a63865</id>
@@ -160,6 +160,20 @@
   </entry>
 
   <entry>
+    <id>urn:uuid:a22a3ba4-f86b-555e-af52-bed49f4fea8f</id>
+    <title><![CDATA[【Rock歌枠】たまには平和に!みんなで楽しくクリスマスパーティ!!🎅🎄✨【#宙月ティラ #Vsinger】]]></title>
+    <link href="https://youtu.be/GcJVPMxLr78" rel="alternate" type="text/html"/>
+    <published>2026-12-24T14:33:05.000Z</published>
+    <updated>2026-12-24T12:01:19.000Z</updated>
+    <author>
+      <name>宙月ティラ</name>
+      <uri>https://www.youtube.com/channel/UCdQYcUyffHZoz0KOwuiG0lQ</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=GcJVPMxLr78 【LIVE on &lt;t:1798113679:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/GcJVPMxLr78/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
     <id>urn:uuid:301e1908-2ee6-5cc6-9186-880f912707e3</id>
     <title><![CDATA[Happy Holiday Everyone!【 iofi / hololive】]]></title>
     <link href="https://youtu.be/a0ERhF40KPc" rel="alternate" type="text/html"/>
@@ -171,6 +185,34 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=a0ERhF40KPc 【LIVE on &lt;t:1798128124:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/a0ERhF40KPc/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:3355209f-9e92-56d7-942c-018ba75528b2</id>
+    <title><![CDATA[【 #ホロクリスマス歌枠リレー 】22時から歌うよー!!メリークリスマス!!【音乃瀬奏】#ReGLOSS]]></title>
+    <link href="https://youtu.be/P1mfvW3qnEA" rel="alternate" type="text/html"/>
+    <published>2026-12-24T13:22:59.000Z</published>
+    <updated>2026-12-24T13:00:42.000Z</updated>
+    <author>
+      <name>Kanade Ch. 音乃瀬奏 ‐ ReGLOSS</name>
+      <uri>https://www.youtube.com/channel/UCWQtYtq9EOB4-I5P-3fh8lA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=P1mfvW3qnEA 【LIVE on &lt;t:1798117242:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/P1mfvW3qnEA/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:615808b4-48c1-5c8c-bf47-899a78d2e968</id>
+    <title><![CDATA[【#ホロクリスマス歌枠リレー】今年もクリスマスはホロライブで!!🎄【#輪堂千速 / #hololive #FLOWGLOW 】]]></title>
+    <link href="https://youtu.be/LvZk1iT3mjI" rel="alternate" type="text/html"/>
+    <published>2026-12-24T13:03:27.000Z</published>
+    <updated>2026-12-24T12:39:46.000Z</updated>
+    <author>
+      <name>Chihaya Ch. 輪堂 千速 - FLOW GLOW</name>
+      <uri>https://www.youtube.com/channel/UCKMWFR6lAstLa7Vbf5dH7ig</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=LvZk1iT3mjI 【LIVE on &lt;t:1798115986:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/LvZk1iT3mjI/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -454,20 +496,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:33fd7f18-e4fb-5323-bd8e-8a8bc6adae1d</id>
-    <title><![CDATA[【#ホロクリスマス歌枠リレー 】いよいよスタートです🎄✨【響咲リオナ/ホロライブ】]]></title>
-    <link href="https://youtu.be/Mb5GhzAxK9o" rel="alternate" type="text/html"/>
-    <published>2026-12-24T07:03:07.000Z</published>
-    <updated>2026-12-24T06:39:39.000Z</updated>
-    <author>
-      <name>Riona Ch. 響咲リオナ - FLOW GLOW</name>
-      <uri>https://www.youtube.com/channel/UC9LSiN9hXI55svYEBrrK-tw</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=Mb5GhzAxK9o 【LIVE on &lt;t:1798094379:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/Mb5GhzAxK9o/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:d75f1188-85e2-5538-9077-fae8e6f5c924</id>
     <title><![CDATA[【UNARCHIVED】IT'S CHRISTMAS EVE!!]]></title>
     <link href="https://youtu.be/mJBrQVh7dwE" rel="alternate" type="text/html"/>
@@ -493,20 +521,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=J7PIBreIOLU 【LIVE on &lt;t:1798124413:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/J7PIBreIOLU/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:3355209f-9e92-56d7-942c-018ba75528b2</id>
-    <title><![CDATA[【 #ホロクリスマス歌枠リレー 】22時から歌うよー!!メリークリスマス!!【音乃瀬奏】#ReGLOSS]]></title>
-    <link href="https://youtu.be/P1mfvW3qnEA" rel="alternate" type="text/html"/>
-    <published>2026-12-23T14:18:13.000Z</published>
-    <updated>2026-12-24T13:00:42.000Z</updated>
-    <author>
-      <name>Kanade Ch. 音乃瀬奏 ‐ ReGLOSS</name>
-      <uri>https://www.youtube.com/channel/UCWQtYtq9EOB4-I5P-3fh8lA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=P1mfvW3qnEA 【LIVE on &lt;t:1798117242:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/P1mfvW3qnEA/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -549,20 +563,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=M2aw-gbleBY 【LIVE on &lt;t:1798128046:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/M2aw-gbleBY/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:615808b4-48c1-5c8c-bf47-899a78d2e968</id>
-    <title><![CDATA[【#ホロクリスマス歌枠リレー】今年もクリスマスはホロライブで!!🎄【#輪堂千速 / #hololive #FLOWGLOW 】]]></title>
-    <link href="https://youtu.be/LvZk1iT3mjI" rel="alternate" type="text/html"/>
-    <published>2026-12-23T08:58:03.000Z</published>
-    <updated>2026-12-24T12:39:46.000Z</updated>
-    <author>
-      <name>Chihaya Ch. 輪堂 千速 - FLOW GLOW</name>
-      <uri>https://www.youtube.com/channel/UCKMWFR6lAstLa7Vbf5dH7ig</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=LvZk1iT3mjI 【LIVE on &lt;t:1798115986:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/LvZk1iT3mjI/maxresdefault.jpg"/>
   </entry>
 
   <entry>
