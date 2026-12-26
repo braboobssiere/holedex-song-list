@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-26T13:56:29.703Z</updated>
+  <updated>2026-12-26T14:26:28.369Z</updated>
 
   <entry>
     <id>urn:uuid:d16de213-a07f-5602-a4bb-5af540a63865</id>
@@ -213,6 +213,34 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=LJ8SDYuz0Lk 【LIVE on &lt;t:1798108808:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/LJ8SDYuz0Lk/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:d058d661-56ad-5bf6-a59e-e93051d67772</id>
+    <title><![CDATA[【#ホロクリスマス歌枠リレー】 お歌をお届け!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊!】 #ホロライブ #アソビまわり隊  #つづり配達中]]></title>
+    <link href="https://youtu.be/_vCt0SbC-EA" rel="alternate" type="text/html"/>
+    <published>2026-12-24T10:02:04.000Z</published>
+    <updated>2026-12-24T09:39:14.000Z</updated>
+    <author>
+      <name>Tsuzuri Ch. 鈴鳴つづり ‐ アソビ★まわり隊!</name>
+      <uri>https://www.youtube.com/channel/UCy9mgxB8pn2C4aNK_MPthDQ</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=_vCt0SbC-EA 【LIVE on &lt;t:1798105154:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/_vCt0SbC-EA/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:7d848bbf-fda7-54c0-8073-9254a2bd3e60</id>
+    <title><![CDATA[盛り上がってるかあああ~~!!【#ホロクリスマス歌枠リレー】 #一条莉々華]]></title>
+    <link href="https://youtu.be/sniwe2J1m7w" rel="alternate" type="text/html"/>
+    <published>2026-12-24T09:42:41.000Z</published>
+    <updated>2026-12-24T09:19:42.000Z</updated>
+    <author>
+      <name>Ririka Ch. 一条莉々華 ‐ ReGLOSS</name>
+      <uri>https://www.youtube.com/channel/UCtyWhCj3AqKh2dXctLkDtng</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=sniwe2J1m7w 【LIVE on &lt;t:1798103982:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/sniwe2J1m7w/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -524,20 +552,6 @@
   </entry>
 
   <entry>
-    <id>urn:uuid:d058d661-56ad-5bf6-a59e-e93051d67772</id>
-    <title><![CDATA[【#ホロクリスマス歌枠リレー】 お歌をお届け!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊!】 #ホロライブ #アソビまわり隊  #つづり配達中]]></title>
-    <link href="https://youtu.be/_vCt0SbC-EA" rel="alternate" type="text/html"/>
-    <published>2026-12-23T07:09:00.000Z</published>
-    <updated>2026-12-24T09:39:14.000Z</updated>
-    <author>
-      <name>Tsuzuri Ch. 鈴鳴つづり ‐ アソビ★まわり隊!</name>
-      <uri>https://www.youtube.com/channel/UCy9mgxB8pn2C4aNK_MPthDQ</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=_vCt0SbC-EA 【LIVE on &lt;t:1798105154:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/_vCt0SbC-EA/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
     <id>urn:uuid:15d159d7-a214-5c3b-8139-d11493e92329</id>
     <title><![CDATA[【 #ホロクリスマス歌枠リレー 】聞いて!Suara merdu bagai di alam fantasy 🌨️❄️]]></title>
     <link href="https://youtu.be/oDUfIi2fxhI" rel="alternate" type="text/html"/>
@@ -605,20 +619,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=nifz9WhmamE 【LIVE on &lt;t:1798114858:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/nifz9WhmamE/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:7d848bbf-fda7-54c0-8073-9254a2bd3e60</id>
-    <title><![CDATA[盛り上がってるかあああ~~!!【#ホロクリスマス歌枠リレー】 #一条莉々華]]></title>
-    <link href="https://youtu.be/sniwe2J1m7w" rel="alternate" type="text/html"/>
-    <published>2026-12-23T03:14:49.000Z</published>
-    <updated>2026-12-24T09:19:42.000Z</updated>
-    <author>
-      <name>Ririka Ch. 一条莉々華 ‐ ReGLOSS</name>
-      <uri>https://www.youtube.com/channel/UCtyWhCj3AqKh2dXctLkDtng</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=sniwe2J1m7w 【LIVE on &lt;t:1798103982:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/sniwe2J1m7w/maxresdefault.jpg"/>
   </entry>
 
   <entry>
