@@ -284,6 +284,25 @@
     }
   },
   {
+    "id": "nV0UCUyUQxU",
+    "title": "【歌枠】めりーくりすまああああああああああああああああああああああああ🎤【風真いろは/ホロライブ】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-25T14:53:40.000Z",
+    "available_at": "2026-12-25T13:00:24.000Z",
+    "duration": 6435,
+    "status": "past",
+    "channel": {
+      "id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "name": "Iroha ch. 風真いろは - holoX -",
+      "org": "Hololive",
+      "suborg": "gm6th Generation -holoX-",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Kazama Iroha"
+    }
+  },
+  {
     "id": "u4Y1Uq0ytHY",
     "title": "【歌枠/KARAOKE】まだまだクリスマスだ~~~!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
     "type": "stream",
@@ -339,25 +358,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/ytc/AIdro_mGXEeXXCCPh-sl2jKYbYpLBuCsjEGDgJaL5RQziYhyugQ=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Shirakami Fubuki"
-    }
-  },
-  {
-    "id": "nV0UCUyUQxU",
-    "title": "【歌枠】めりーくりすまああああああああああああああああああああああああ🎤【風真いろは/ホロライブ】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-25T12:27:51.000Z",
-    "available_at": "2026-12-25T13:00:24.000Z",
-    "duration": 6441,
-    "status": "past",
-    "channel": {
-      "id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "name": "Iroha ch. 風真いろは - holoX -",
-      "org": "Hololive",
-      "suborg": "gm6th Generation -holoX-",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Kazama Iroha"
     }
   },
   {
@@ -1339,7 +1339,7 @@
     "published_at": "2026-12-22T22:27:34.000Z",
     "available_at": "2026-12-25T02:35:17.000Z",
     "duration": 41851,
-    "status": "past",
+    "status": "missing",
     "live_tl_count": {
       "en": 98
     },
