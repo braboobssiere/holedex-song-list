@@ -3,7 +3,7 @@
   <id>urn:uuid:a4d08d69-5955-59c0-ba3a-6011f22581bb</id>
   <title>Hololive Stream Feed</title>
   <link href="https://raw.githubusercontent.com/braboobssiere/holedex-song-list/main/feeds/holodex.atom" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-28T01:56:28.626Z</updated>
+  <updated>2026-12-28T02:26:33.251Z</updated>
 
   <entry>
     <id>urn:uuid:071dd3ca-4cc2-5b93-aaca-76afde5e4f9b</id>
@@ -31,6 +31,20 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=KPzuUQZYraI 【LIVE on &lt;t:1798383607:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/KPzuUQZYraI/maxresdefault.jpg"/>
+  </entry>
+
+  <entry>
+    <id>urn:uuid:c9506946-5416-5a22-8f3e-ec00e4b8631e</id>
+    <title><![CDATA[【歌枠】今年最後のオタクギャル歌枠【 #UNIT_B / #宵凪ネオン】]]></title>
+    <link href="https://youtu.be/4QRO6ts6CSc" rel="alternate" type="text/html"/>
+    <published>2026-12-27T13:49:54.000Z</published>
+    <updated>2026-12-28T03:00:00.000Z</updated>
+    <author>
+      <name>UNIT B (Pre-Debut) - mekPark</name>
+      <uri>https://www.youtube.com/channel/UC3OH5FKQ3qtl4uRme_vZTgA</uri>
+    </author>
+    <summary><![CDATA[https://www.youtube.com/watch?v=4QRO6ts6CSc 【LIVE on &lt;t:1798426800:f&gt;】]]></summary>
+    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/4QRO6ts6CSc/maxresdefault.jpg"/>
   </entry>
 
   <entry>
@@ -633,20 +647,6 @@
     </author>
     <summary><![CDATA[https://www.youtube.com/watch?v=8lMFKsrNBqU 【LIVE on &lt;t:1798096814:f&gt;】]]></summary>
     <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/8lMFKsrNBqU/maxresdefault.jpg"/>
-  </entry>
-
-  <entry>
-    <id>urn:uuid:a6109ecb-b1fa-5da1-9254-15a6577ce826</id>
-    <title><![CDATA[【#ホロクリスマス歌枠リレー】めりーくりすます!🎄【ホロライブ/さくらみこ】]]></title>
-    <link href="https://youtu.be/ScuH1AXGn88" rel="alternate" type="text/html"/>
-    <published>2026-12-24T07:22:37.000Z</published>
-    <updated>2026-12-24T07:01:06.000Z</updated>
-    <author>
-      <name>Miko Ch. さくらみこ</name>
-      <uri>https://www.youtube.com/channel/UC-hM6YJuNYVAmUWxeIr9FeA</uri>
-    </author>
-    <summary><![CDATA[https://www.youtube.com/watch?v=ScuH1AXGn88 【LIVE on &lt;t:1798095666:f&gt;】]]></summary>
-    <link rel="enclosure" type="image/jpeg" href="https://img.youtube.com/vi/ScuH1AXGn88/maxresdefault.jpg"/>
   </entry>
 
   <entry>
