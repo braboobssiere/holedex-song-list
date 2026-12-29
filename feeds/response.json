@@ -1,13 +1,35 @@
 [
   {
+    "id": "voyC1Tu_NEs",
+    "title": "【歌枠】 夜にまったり歌っていこうか【ときのそら/ホロライブ】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-29T14:15:23.000Z",
+    "available_at": "2026-12-29T14:18:59.000Z",
+    "duration": 0,
+    "status": "live",
+    "channel": {
+      "id": "UCp6993wxpyDPHUpavwDFqgg",
+      "name": "SoraCh. ときのそらチャンネル",
+      "org": "Hololive",
+      "suborg": "0v0th Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/QptILcxFIY8S6gku6TUj7koTTOsWRhqEudcdXASpfzOJwHcxxxCyRbizQ7xt4DtALFqDa5Kh=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Tokino Sora"
+    }
+  },
+  {
     "id": "CK6R7mxtX7w",
     "title": "【歌枠】 夜にまったり歌っていこうか【ときのそら/ホロライブ】",
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-29T13:35:39.000Z",
-    "available_at": "2026-12-29T14:00:00.000Z",
-    "duration": 0,
-    "status": "upcoming",
+    "available_at": "2026-12-29T14:01:13.000Z",
+    "duration": 810,
+    "status": "past",
+    "live_tl_count": {
+      "en": 16
+    },
     "channel": {
       "id": "UCp6993wxpyDPHUpavwDFqgg",
       "name": "SoraCh. ときのそらチャンネル",
@@ -45,7 +67,7 @@
     "available_at": "2026-12-29T12:00:09.000Z",
     "duration": 5931,
     "status": "past",
-    "songcount": 7,
+    "songcount": 9,
     "channel": {
       "id": "UC8rcEBzJSleTkf_-agPM20g",
       "name": "IRyS Ch. hololive",
@@ -1232,26 +1254,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/guBD_mriQQ0zggwNTlJw9CwIXomW701w6q_8QsJ_Y3HvfI95AGiv-zcrQeyAdad6eKH9HoiN3Q=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Ichijou Ririka"
-    }
-  },
-  {
-    "id": "aDeYH_Wp5wk",
-    "title": "【 #ホロクリスマス歌枠リレー 】6時が好きな女のクリスマス歌枠リレー!【 桃鈴ねね / hololive 】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-24T09:22:51.000Z",
-    "available_at": "2026-12-24T08:59:48.000Z",
-    "duration": 1230,
-    "status": "past",
-    "songcount": 5,
-    "channel": {
-      "id": "UCAWSyEs_Io8MtpY3m-zqILA",
-      "name": "Nene Ch.桃鈴ねね",
-      "org": "Hololive",
-      "suborg": "ga5th Generation (holoFive)",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/yQDRxiMIkbHsn7e4s6BCIBCNb3WmiV1myrpo6Lq2-dfCmAn1N47y12mhZg0NOfQMWQMYW4Qm=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Momosuzu Nene"
     }
   },
   {
