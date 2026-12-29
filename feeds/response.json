@@ -1,5 +1,24 @@
 [
   {
+    "id": "CK6R7mxtX7w",
+    "title": "【歌枠】 夜にまったり歌っていこうか【ときのそら/ホロライブ】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-29T13:35:39.000Z",
+    "available_at": "2026-12-29T14:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UCp6993wxpyDPHUpavwDFqgg",
+      "name": "SoraCh. ときのそらチャンネル",
+      "org": "Hololive",
+      "suborg": "0v0th Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/QptILcxFIY8S6gku6TUj7koTTOsWRhqEudcdXASpfzOJwHcxxxCyRbizQ7xt4DtALFqDa5Kh=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Tokino Sora"
+    }
+  },
+  {
     "id": "OmtGDXv3IRA",
     "title": "Catch Your Name - HOLOSTARS English",
     "type": "stream",
@@ -24,8 +43,9 @@
     "topic_id": "singing",
     "published_at": "2026-12-28T16:01:24.000Z",
     "available_at": "2026-12-29T12:00:09.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 5931,
+    "status": "past",
+    "songcount": 7,
     "channel": {
       "id": "UC8rcEBzJSleTkf_-agPM20g",
       "name": "IRyS Ch. hololive",
@@ -1232,26 +1252,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/yQDRxiMIkbHsn7e4s6BCIBCNb3WmiV1myrpo6Lq2-dfCmAn1N47y12mhZg0NOfQMWQMYW4Qm=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Momosuzu Nene"
-    }
-  },
-  {
-    "id": "stEyOID7imE",
-    "title": "【 #ホロクリスマス歌枠リレー 】クリスマスはホロライブメドレー✨【ホロライブ/夏色まつり】",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-24T09:08:41.000Z",
-    "available_at": "2026-12-24T08:40:06.000Z",
-    "duration": 1238,
-    "status": "past",
-    "songcount": 5,
-    "channel": {
-      "id": "UCQ0UDLQCjY0rmuxCDE38FGg",
-      "name": "Matsuri Channel 夏色まつり",
-      "org": "Hololive",
-      "suborg": "c 1st Generation",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/LZBvU0s_S-xi7fHmeab_iA8ztfGimxzisUBMODGKaIEx3r3R-tIDReiX3SlmbH2showigElJ=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Natsuiro Matsuri"
     }
   },
   {
