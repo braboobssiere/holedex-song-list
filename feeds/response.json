@@ -1,13 +1,32 @@
 [
   {
+    "id": "qa_aDs-lQ6g",
+    "title": "【歌枠】今年最後の滅びのバーストストリーム失礼します【ホロライブ/癒月ちょこ】",
+    "type": "stream",
+    "topic_id": "singing",
+    "published_at": "2026-12-30T12:18:29.000Z",
+    "available_at": "2026-12-30T14:00:00.000Z",
+    "duration": 0,
+    "status": "upcoming",
+    "channel": {
+      "id": "UC1suqwovbL1kzsoaZgFZLKg",
+      "name": "Choco Ch. 癒月ちょこ",
+      "org": "Hololive",
+      "suborg": "d 2nd Generation",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/gv-5tmPSiFipkP01atgnCS6WwdxzUxfermmqGw_UhuDNtRFmbdb2NALcL6rR0LxaM5JX9JhE9g=s800-c-k-c0x00ffffff-no-rj",
+      "english_name": "Yuzuki Choco"
+    }
+  },
+  {
     "id": "o8fdI3m5y-I",
     "title": "【 #独り紅白歌合戦 】毎年恒例独り紅白!2026年、勝利するのは紅組か白組か!??【博衣こより/ホロライブ】",
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-30T05:22:30.000Z",
     "available_at": "2026-12-30T10:00:04.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 6964,
+    "status": "past",
     "channel": {
       "id": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "name": "Koyori ch. 博衣こより - holoX -",
@@ -87,8 +106,8 @@
     "topic_id": "3D_Stream",
     "published_at": "2026-12-28T16:33:10.000Z",
     "available_at": "2026-12-30T11:01:07.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 3701,
+    "status": "past",
     "channel": {
       "id": "UCvzGlP9oQwU--Y0r9id_jnA",
       "name": "Subaru Ch. 大空スバル",
@@ -1256,26 +1275,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/087yj2idU-aFOILEg1aycYQopvTOEQw4oILbI4p0u5jjSwauZRzfQkNvIhcKeUdLK-4owPQa4w=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Yukoku Roberu"
-    }
-  },
-  {
-    "id": "_vCt0SbC-EA",
-    "title": "【#ホロクリスマス歌枠リレー】 お歌をお届け!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊!】 #ホロライブ #アソビまわり隊  #つづり配達中",
-    "type": "stream",
-    "topic_id": "singing",
-    "published_at": "2026-12-24T10:02:04.000Z",
-    "available_at": "2026-12-24T09:39:14.000Z",
-    "duration": 1249,
-    "status": "past",
-    "songcount": 4,
-    "channel": {
-      "id": "UCy9mgxB8pn2C4aNK_MPthDQ",
-      "name": "Tsuzuri Ch. 鈴鳴つづり ‐ アソビ★まわり隊!",
-      "org": "Hololive",
-      "suborg": "gpASOBI★MAWARI-TAI!",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/XcXvmoDV0Cx77O7Lh730dwbR-f2-XlSwPSdvcfh_zS5jBY3R2Qe0NWEGeJTWVXDY025ShlmER2o=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "Suzuna Tsuzuri"
     }
   },
   {
