@@ -184,7 +184,7 @@
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-30T02:15:28.000Z",
-    "available_at": "2027-01-01T04:00:00.000Z",
+    "available_at": "2027-01-01T05:00:00.000Z",
     "duration": 0,
     "status": "upcoming",
     "channel": {
@@ -1745,8 +1745,8 @@
     "topic_id": "singing",
     "published_at": "2026-12-20T21:09:17.000Z",
     "available_at": "2027-01-01T02:54:11.000Z",
-    "duration": 0,
-    "status": "live",
+    "duration": 2687,
+    "status": "past",
     "channel": {
       "id": "UCJv02SHZgav7Mv3V0kBOR8Q",
       "name": "Goldbullet Ch. HOLOSTARS-EN",
