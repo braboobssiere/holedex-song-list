@@ -1,13 +1,31 @@
 [
   {
+    "id": "bP4yieSGhOQ",
+    "title": "【2027】新年から大暴れ!!巨大カルタでガチ争奪戦!【#ReGLOSS名言カルタ】",
+    "type": "stream",
+    "topic_id": "3D_Stream",
+    "published_at": "2027-01-01T03:00:09.000Z",
+    "available_at": "2027-01-01T03:00:09.000Z",
+    "duration": 1477,
+    "status": "past",
+    "channel": {
+      "id": "UC10wVt6hoQiwySRhz7RdOUA",
+      "name": "hololive ReGLOSS",
+      "org": "Hololive",
+      "suborg": "0fOfficial",
+      "type": "vtuber",
+      "photo": "https://yt3.ggpht.com/VSEPzRMRZy7FNnZmFujYmVgG24tdNxaLYxfbnQT998wkxBBKm-1VAOq-rbsNZJ-hghM4Ov3FyQ=s800-c-k-c0x00ffffff-no-rj"
+    }
+  },
+  {
     "id": "FlJsVXr-5hM",
     "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
     "type": "stream",
     "topic_id": "singing",
     "published_at": "2026-12-31T16:20:46.000Z",
-    "available_at": "2027-01-01T04:00:00.000Z",
+    "available_at": "2027-01-01T03:59:19.000Z",
     "duration": 0,
-    "status": "upcoming",
+    "status": "live",
     "channel": {
       "id": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "name": "Koseki Bijou Ch. hololive",
@@ -88,6 +106,7 @@
     "available_at": "2026-12-31T12:12:57.000Z",
     "duration": 10588,
     "status": "past",
+    "songcount": 27,
     "channel": {
       "id": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "name": "astel ch.アステル",
@@ -149,6 +168,7 @@
     "available_at": "2026-12-30T13:04:16.000Z",
     "duration": 43002,
     "status": "past",
+    "songcount": 2,
     "channel": {
       "id": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "name": "Miko Ch. さくらみこ",
@@ -168,6 +188,7 @@
     "available_at": "2026-12-30T10:00:04.000Z",
     "duration": 6964,
     "status": "past",
+    "songcount": 9,
     "channel": {
       "id": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "name": "Koyori ch. 博衣こより - holoX -",
@@ -4952,28 +4973,6 @@
       "type": "vtuber",
       "photo": "https://yt3.ggpht.com/BdDiFgWqsdy-xopINofLF3pfT79R9BAB8LPV3zrPCW3ZsFLiWD6EEete_QUEPClzmvND8RRfWg=s800-c-k-c0x00ffffff-no-rj",
       "english_name": "Nemukumo Tsukuri"
-    }
-  },
-  {
-    "id": "hqQ5-vgX00M",
-    "title": "【#ねぽっくすday1】ねぽっくす! 〜ねぽらぼ×秘密結社holoX〜【チラ見せ】",
-    "type": "stream",
-    "topic_id": "3D_Stream",
-    "published_at": "2026-09-26T08:35:04.000Z",
-    "available_at": "2026-09-26T07:49:05.000Z",
-    "duration": 2562,
-    "status": "past",
-    "live_tl_count": {
-      "en": 62
-    },
-    "channel": {
-      "id": "UCJFZiqLMntJufDCHc6bQixg",
-      "name": "hololive ホロライブ - VTuber Group",
-      "org": "Hololive",
-      "suborg": "0aOfficial",
-      "type": "vtuber",
-      "photo": "https://yt3.ggpht.com/rl6ZG9_MqKPDABLRDNG75FPX7EOPGXHtJ-2Hm97yqWziq6gkcwnsSe6wA8vv8xIhGuQe9joF=s800-c-k-c0x00ffffff-no-rj",
-      "english_name": "hololive VTuber Group"
     }
   },
   {
